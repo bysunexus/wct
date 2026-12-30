@@ -18,6 +18,8 @@ WCT 是一个在浏览器里定制 OpenWrt / ImmortalWrt 固件的小工具。�
 
 ## 快速开始
 
+> **内存要求：最小 4 GB，推荐 8 GB。** 内存过小会导致 ImageBuilder 编译镜像失败；使用 Docker 时请确保容器可用内存（或宿主机空闲内存）满足要求，不要给容器设置低于 4 GB 的内存上限。
+
 ### 方式一：Docker Compose（推荐）
 
 仓库自带 `compose.yaml`，会直接拉取 GitHub Actions 构建并发布到 GHCR 的镜像：
@@ -221,6 +223,7 @@ docker login ghcr.io
 
 ## 注意事项
 
+- 运行环境建议至少 4 GB 内存，推荐 8 GB；内存不足时镜像编译会失败。
 - WCT 面向本机或内部使用，没有登录鉴权，请不要直接暴露到公网。
 - 修改类接口（POST/PUT/DELETE）要求请求头 `X-WCT-Client: web`，用 curl 调试时请自行添加。
 - 日志和错误信息不会输出密码或密钥内容；会话文件权限为 `0600`。
