@@ -142,3 +142,9 @@
 - 无外网构建兼容（m01968）：移除首行 `# syntax=docker/dockerfile:1`，避免 BuildKit 额外拉取 `docker.io/docker/dockerfile:1` 前端镜像；本 Dockerfile 只用到内置前端已支持的语法。若基础镜像也未缓存，仍需可访问镜像仓库或配置镜像加速/代理。
 - 其他选项：Alpine 运行时（体积小但 ImageBuilder 依赖 GNU 工具链与 python3-distutils，兼容风险大）；单阶段构建（会把 Node/Go 工具链与源码带入镜像，体积大）；把监听地址改到配置文件（会影响本地非容器运行，故用环境变量覆盖）；额外生成 docker-compose.yml（用户未要求，未生成）。
 - 验证：已确认 Docker Hub 存在 `node:22-bookworm-slim`、`golang:1.27.5-bookworm`、`debian:bookworm-slim`，并核对全部 apt 包名在 bookworm 仓库可用；当前环境未安装 docker/podman，无法实际执行 `docker build`。
+
+### D18. GitHub Actions 自动构建并发布 Docker 镜像到 GHCR
+- 需求（m01990）：代码变动时触发编译 Docker 镜像并发布到 ghcr.io。
+- 实现：新增 `.github/workflows/docker.yml`。触发条件：任意分支 push、`v*` tag push、`pull_request`、`workflow_dispatch`；`concurrency` 按 workflow+ref 取消旧构建；权限 `contents: read`、`packages: write`。步骤：`actions/checkout@v4` → 生成小写镜像名 `ghcr.io/<owner>/<repo>` → `docker/setup-buildx-action@v3` → 非 PR 用 `docker/login-action@v3` 以 `github.actor` + `GITHUB_TOKEN` 登录 GHCR → `docker/metadata-action@v5` 生成标签（分支名、tag、semver `{{version}}`/`{{major}}.{{minor}}`、`sha-<short>`、默认分支 `latest`）→ `docker/build-push-action@v6` 构建并推送，使用 GitHub Actions 缓存（`type=gha`），平台 `linux/amd64`；PR 只构建不推送。README 补充 Actions 与 GHCR 拉取说明。
+- 其他选项：仅监听 main/默认分支（无法构建其他分支与 tag 镜像）；用 PAT 登录 GHCR（需要额外 secret，`GITHUB_TOKEN` 足够）；多架构 amd64+arm64（需要 QEMU/arm64 构建，耗时明显增加，当前未要求）；不处理 PR（PR 无写权限，会失败，故 PR 只构建验证）；直接使用 `github.repository` 作为镜像名（含大写时 GHCR 拒绝，故先转小写）。
+- 验证：YAML 静态检查（如可用）与内容复核；实际推送需在 GitHub 仓库运行后验证。

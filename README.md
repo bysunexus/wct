@@ -76,6 +76,23 @@ docker run -d --name wct -p 8088:8088 \
 - `.dockerignore` 排除了 `web/node_modules`、`web/dist`、`bin`、`docs`、`demo` 等本机产物，前端与后端均在构建阶段重新生成。
 - 容器内默认使用非 root 用户 `wct`（UID/GID `1000`）运行。挂载 `/bwrtbuilder`、`/bwrtimages`、`/var/log/wct` 时需确保宿主机目录对该 UID/GID 可写；如宿主机用户 UID 不同，可用 `docker build --build-arg WCT_UID=$(id -u) --build-arg WCT_GID=$(id -g) -t wct .` 重新构建，或 `sudo chown -R 1000:1000` 调整宿主机目录。
 
+## GitHub Actions 自动构建镜像
+
+仓库包含 `.github/workflows/docker.yml`：
+
+- 推送到任意分支、推送 `v*` 标签、提交 Pull Request 或手动触发时，自动构建 Docker 镜像。
+- 非 Pull Request 事件会登录 GHCR（使用 `GITHUB_TOKEN`）并推送镜像到 `ghcr.io/<owner>/<repo>`（仓库名自动转小写）。
+- 标签规则：分支名、`sha-<短哈希>`、默认分支额外打 `latest`；`v*` 标签额外生成 `v*` 与语义化版本标签（如 `1.2.3`、`1.2`）。
+- Pull Request 只构建验证，不推送镜像。
+
+拉取示例：
+
+```bash
+docker pull ghcr.io/<owner>/<repo>:latest
+```
+
+首次推送后需到 GitHub 仓库的 Packages 页面确认镜像包可见性（默认可能为私有）；如为私有，拉取前需 `docker login ghcr.io`。
+
 ## 配置（configs/config.yaml）
 
 - `server.listen`：默认 `127.0.0.1:8088`。对外暴露请自行加反向代理或改为 `0.0.0.0:8088`。
