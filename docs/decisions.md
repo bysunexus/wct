@@ -148,3 +148,21 @@
 - 实现：新增 `.github/workflows/docker.yml`。触发条件：任意分支 push、`v*` tag push、`pull_request`、`workflow_dispatch`；`concurrency` 按 workflow+ref 取消旧构建；权限 `contents: read`、`packages: write`。步骤：`actions/checkout@v4` → 生成小写镜像名 `ghcr.io/<owner>/<repo>` → `docker/setup-buildx-action@v3` → 非 PR 用 `docker/login-action@v3` 以 `github.actor` + `GITHUB_TOKEN` 登录 GHCR → `docker/metadata-action@v5` 生成标签（分支名、tag、semver `{{version}}`/`{{major}}.{{minor}}`、`sha-<short>`、默认分支 `latest`）→ `docker/build-push-action@v6` 构建并推送，使用 GitHub Actions 缓存（`type=gha`），平台 `linux/amd64`；PR 只构建不推送。README 补充 Actions 与 GHCR 拉取说明。
 - 其他选项：仅监听 main/默认分支（无法构建其他分支与 tag 镜像）；用 PAT 登录 GHCR（需要额外 secret，`GITHUB_TOKEN` 足够）；多架构 amd64+arm64（需要 QEMU/arm64 构建，耗时明显增加，当前未要求）；不处理 PR（PR 无写权限，会失败，故 PR 只构建验证）；直接使用 `github.repository` 作为镜像名（含大写时 GHCR 拒绝，故先转小写）。
 - 验证：YAML 静态检查（如可用）与内容复核；实际推送需在 GitHub 仓库运行后验证。
+
+### D19. 添加 GPLv3 许可证
+- 需求（m01996）：添加 GPLv3 license。
+- 实现：在仓库根目录添加标准 GPLv3 全文 `LICENSE`（与系统 `/usr/share/common-licenses/GPL-3` 一致，35KB，未改写条款）；README 末尾增加“许可证”章节说明项目基于 GPL-3.0 发布并链接 `LICENSE`。
+- 其他选项：GPL-3.0-or-later（需在源代码头部或 README 明确 “or later” 声明，当前未声明，仅按 GPLv3 提供）；MIT/Apache-2.0（更宽松但不符合用户指定 GPLv3）；给每个源文件加版权/SPDX 头（工作量大且未提供版权人信息，暂未添加）。
+- 验证：`head/tail LICENSE` 与系统 GPL-3 一致；SHA256 对比一致；README 许可证章节存在。
+
+### D20. 新增 compose.yaml（拉取 GHCR 镜像）
+- 需求（m02004）：新建 `compose.yaml`，其中拉取 ghcr.io 上的镜像。
+- 实现：新增 `compose.yaml`，服务 `wct` 使用 `image: ghcr.io/bysunexus/wct:latest`（由 `git remote origin` 得到仓库 `bysunexus/wct`，与 workflow 的 `ghcr.io/<owner>/<repo>` 命名一致），`container_name: wct`，`pull_policy: always`，`restart: unless-stopped`，端口映射 `8088:8088`，环境变量 `WCT_SERVER_LISTEN=0.0.0.0:8088`；挂载命名卷 `wct-builder:/bwrtbuilder`、`wct-images:/bwrtimages`、`wct-logs:/var/log/wct` 并在顶层声明三个卷。README 的 Docker 章节补充 compose 用法。
+- 其他选项：使用 `build: .` 本地构建（不符合“拉取 ghcr.io 镜像”的要求）；用宿主机 bind mount（需手工处理非 root UID 1000 的目录权限，开箱即用性差，命名卷由镜像目录属主初始化更省事）；固定某一版本 tag（会错过 latest 更新，当前保留 latest 由 `pull_policy: always` 主动拉取）。
+- 验证：YAML 静态检查；当前环境无 docker，未能实际执行 `docker compose config` / `docker compose up`。
+
+### D21. 重写 README 为面向使用者的说明
+- 需求（m02013）：重新生成 README，使用人类易读的方式改写，功能使用步骤配合软件截图。
+- 实现：按“简介 → 界面预览 → 快速开始（Compose / Docker / 本地二进制）→ 五步使用指南 → 配置 → 软件目录数据 → 开发与常用命令 → Docker 自动发布 → 注意事项 → 许可证”重写 `README.md`；在界面预览和步骤说明中引用已有截图 `docs/screenshots/step1-select.png`、`docs/screenshots/step5-build.png`；更新工作目录说明为当前的 `{发行版}-{版本号}-{型号}-{CRC32}` 命名，并补充 Compose、非 root 挂载权限、环境变量覆盖等新内容。
+- 其他选项：继续保留原技术清单式 README（信息密度高但不易读）；为每个步骤新生成截图（当前仅有第一步和第五步截图，重新截图需要运行演示页或真实服务并处理浏览器视口，本次沿用已有截图）；把详细设计留在 README（改为指向 `docs/`）。
+- 验证：核对 README 中命令、路径、镜像名、配置项与现有 Dockerfile/compose.yaml/workflow 一致；Markdown 图片路径存在。
