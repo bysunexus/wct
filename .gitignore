@@ -1,0 +1,14 @@
+# 依赖
+web/node_modules/
+demo/node_modules/
+
+# 构建产物
+bin/
+web/dist/
+demo/dist/
+internal/webui/dist/assets/
+internal/webui/dist/index.html
+
+# 日志与系统文件
+*.log
+.DS_Store

@@ -1,0 +1,2618 @@
+{
+  "luci": {
+    "description": "路由器系统默认的网页管理后台界面",
+    "type": "必备"
+  },
+  "luci-base": {
+    "description": "网页管理界面的核心基础框架包",
+    "type": "必备"
+  },
+  "luci-compat": {
+    "description": "LuCI 兼容层，用于兼容旧版 Lua 编写的插件界面",
+    "type": "必备"
+  },
+  "luci-app-acme": {
+    "description": "通过 ACME 协议自动申请和续期免费的 SSL/TLS（HTTPS）证书",
+    "type": "网络"
+  },
+  "luci-app-adguardhome": {
+    "description": "AdGuard Home 全网去广告与 DNS 过滤服务器管理界面",
+    "type": "DNS/去广告"
+  },
+  "luci-app-advanced-reboot": {
+    "description": "双分区路由器高级重启工具，支持切换启动分区或重启至恢复模式",
+    "type": "系统"
+  },
+  "luci-app-argon-config": {
+    "description": "Argon 主题的个性化配置插件（背景、透明度、颜色等）",
+    "type": "主题"
+  },
+  "luci-app-aria2": {
+    "description": "Aria2 轻量级多线程下载工具（支持 HTTP/FTP/BT/磁力）",
+    "type": "下载/媒体"
+  },
+  "luci-app-cifs-mount": {
+    "description": "挂载局域网内其他设备的 CIFS/SMB 共享目录到本地",
+    "type": "存储/文件"
+  },
+  "luci-app-commands": {
+    "description": "在 LuCI 网页端自定义并一键执行 Shell 命令",
+    "type": "系统"
+  },
+  "luci-app-ddns": {
+    "description": "动态域名解析（DDNS）客户端，自动更新域名对应的公网 IP",
+    "type": "网络"
+  },
+  "luci-app-diskman": {
+    "description": "硬盘分区、格式化、挂载与 RAID/Btrfs 管理工具",
+    "type": "存储/文件"
+  },
+  "luci-app-docker": {
+    "description": "Docker 容器服务的配置与管理界面",
+    "type": "Docker/虚拟化"
+  },
+  "luci-app-dockerman": {
+    "description": "功能全面的 Docker 容器、镜像、网络、卷图形化管理面板",
+    "type": "Docker/虚拟化"
+  },
+  "luci-app-easytier": {
+    "description": "EasyTier 去中心化异地组网 VPN 工具管理界面",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-filetransfer": {
+    "description": "在网页端快速上传/下载文件以及安装本地 IPK 软件包",
+    "type": "存储/文件"
+  },
+  "luci-app-frpc": {
+    "description": "FRP 内网穿透客户端，将内网服务映射至公网服务器",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-frps": {
+    "description": "FRP 内网穿透服务端，接收来自内网 frpc 的转发连接",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-hd-idle": {
+    "description": "设置外接机械硬盘空闲时自动休眠以降低功耗和噪音",
+    "type": "存储/文件"
+  },
+  "luci-app-homeassistant": {
+    "description": "Home Assistant 开源智能家居平台管理界面",
+    "type": "智能家居/应用"
+  },
+  "luci-app-homeproxy": {
+    "description": "基于 sing-box 的现代高性能代理工具管理界面",
+    "type": "代理"
+  },
+  "luci-app-https-dns-proxy": {
+    "description": "DNS over HTTPS (DoH) 加密 DNS 代理转发客户端",
+    "type": "DNS/去广告"
+  },
+  "luci-app-ksmbd": {
+    "description": "基于 Linux 内核的高性能 SMB 文件共享服务",
+    "type": "存储/文件"
+  },
+  "luci-app-minidlna": {
+    "description": "MiniDLNA 轻量级多媒体共享服务（DLNA/UPnP）",
+    "type": "下载/媒体"
+  },
+  "luci-app-mosdns": {
+    "description": "MosDNS 模块化 DNS 分流、防污染与缓存转发工具",
+    "type": "DNS/去广告"
+  },
+  "luci-app-netdata": {
+    "description": "Netdata 实时系统性能与网络流量可视化监控工具",
+    "type": "监控"
+  },
+  "luci-app-nginx": {
+    "description": "Nginx 高性能 Web 服务器与反向代理管理界面",
+    "type": "网络"
+  },
+  "luci-app-nlbwmon": {
+    "description": "基于 Netlink 的轻量级局域网客户端带宽与流量统计工具",
+    "type": "监控"
+  },
+  "luci-app-openclash": {
+    "description": "基于 Clash/Mihomo 内核的功能强大图形化代理客户端",
+    "type": "代理"
+  },
+  "luci-app-openvpn-server": {
+    "description": "OpenVPN 服务端配置与客户端证书生成管理工具",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-passwall": {
+    "description": "支持多种协议的 PassWall 科学上网与分流代理插件",
+    "type": "代理"
+  },
+  "luci-app-pbr": {
+    "description": "基于策略的路由（Policy-Based Routing），按规则指定出口接口",
+    "type": "网络"
+  },
+  "luci-app-qbittorrent": {
+    "description": "qBittorrent 开源 BT/PT 下载客户端管理界面",
+    "type": "下载/媒体"
+  },
+  "luci-app-rclone": {
+    "description": "Rclone 云存储挂载与多网盘同步管理工具",
+    "type": "存储/文件"
+  },
+  "luci-app-samba4": {
+    "description": "Samba 4 局域网文件共享（SMB/CIFS）服务管理界面",
+    "type": "存储/文件"
+  },
+  "luci-app-smartdns": {
+    "description": "SmartDNS 本地 DNS 服务器，并发查询多上游并返回最快 IP",
+    "type": "DNS/去广告"
+  },
+  "luci-app-softether": {
+    "description": "SoftEther 多协议 VPN 服务器/客户端管理界面",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-sqm": {
+    "description": "智能队列管理（SQM），减少网络缓冲膨胀（Bufferbloat）",
+    "type": "网络"
+  },
+  "luci-app-ssr-plus": {
+    "description": "SSR Plus+ 多协议代理客户端（支持 SS/SSR/V2Ray/Trojan 等）",
+    "type": "代理"
+  },
+  "luci-app-statistics": {
+    "description": "基于 collectd 的路由器 CPU、内存、网络等历史图表统计工具",
+    "type": "监控"
+  },
+  "luci-app-syncdial": {
+    "description": "多线多拨（MACVLAN 虚拟网卡并发 PPPoE 拨号）插件",
+    "type": "网络"
+  },
+  "luci-app-tailscale": {
+    "description": "Tailscale 基于 WireGuard 的零配置异地组网工具",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-temp-status": {
+    "description": "实时查看路由器 CPU/主板/硬盘等硬件温度状态",
+    "type": "监控"
+  },
+  "luci-app-transmission": {
+    "description": "Transmission 轻量级 BT/PT 下载客户端管理界面",
+    "type": "下载/媒体"
+  },
+  "luci-app-ttyd": {
+    "description": "在网页浏览器中直接打开路由器 SSH/命令行终端",
+    "type": "系统"
+  },
+  "luci-app-udpxy": {
+    "description": "将组播 IPTV 信号转换为单播 HTTP 流供设备观看",
+    "type": "网络"
+  },
+  "luci-app-uhttpd": {
+    "description": "OpenWrt 默认轻量级 Web 服务器 uHTTPd 的配置界面",
+    "type": "网络"
+  },
+  "luci-app-upnp": {
+    "description": "通用即插即用（UPnP/NAT-PMP）自动端口映射服务",
+    "type": "网络"
+  },
+  "luci-app-usb-printer": {
+    "description": "通过路由器 USB 接口共享本地打印机给局域网设备",
+    "type": "工具"
+  },
+  "luci-app-v2raya": {
+    "description": "v2rayA 轻量易用的 V2Ray/Xray 网页端代理客户端",
+    "type": "代理"
+  },
+  "luci-app-watchcat": {
+    "description": "网络连通性监控与看门狗，断网时自动重启网络或路由器",
+    "type": "系统"
+  },
+  "luci-app-webdav": {
+    "description": "提供 WebDAV 网络文件访问与共享服务",
+    "type": "存储/文件"
+  },
+  "luci-app-wifischedule": {
+    "description": "按时间表自动定时开启或关闭 Wi-Fi 无线网络",
+    "type": "网络"
+  },
+  "luci-app-wol": {
+    "description": "网络唤醒（Wake-on-LAN），通过局域网远程开机",
+    "type": "工具"
+  },
+  "luci-app-xray": {
+    "description": "Xray 代理核心的图形化配置与管理界面",
+    "type": "代理"
+  },
+  "luci-app-zerotier": {
+    "description": "ZeroTier 虚拟局域网与异地组网 VPN 管理界面",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-3cat": {
+    "description": "3cat 轻量级端口转发与内网穿透/代理工具",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-3ginfo-lite": {
+    "description": "轻量级 3G/4G/5G 蜂窝网络信号与模组信息监控界面",
+    "type": "通信/蜂窝网络"
+  },
+  "luci-app-3proxy": {
+    "description": "3proxy 轻量级多协议代理服务器（HTTP/SOCKS）",
+    "type": "代理"
+  },
+  "luci-app-51ddns": {
+    "description": "51DNS 动态域名解析客户端",
+    "type": "网络"
+  },
+  "luci-app-LingTiGameAcc": {
+    "description": "灵缇游戏加速器路由器端插件",
+    "type": "游戏加速"
+  },
+  "luci-app-accesscontrol": {
+    "description": "上网时间控制，限制指定局域网设备的联网时段",
+    "type": "安全"
+  },
+  "luci-app-accesscontrol-plus": {
+    "description": "增强版上网时间控制与设备访问权限管理插件",
+    "type": "安全"
+  },
+  "luci-app-acl": {
+    "description": "LuCI 网页管理界面用户的访问控制列表（ACL）权限管理",
+    "type": "系统"
+  },
+  "luci-app-adblock": {
+    "description": "基于 dnsmasq 的开源广告域名拦截插件",
+    "type": "DNS/去广告"
+  },
+  "luci-app-adblock-fast": {
+    "description": "高效低占用的 DNS 级广告拦截工具（原 simple-adblock）",
+    "type": "DNS/去广告"
+  },
+  "luci-app-adbyby-plus": {
+    "description": "Adbyby Plus+ HTTP/HTTPS 网页与视频广告过滤插件",
+    "type": "DNS/去广告"
+  },
+  "luci-app-advancedplus": {
+    "description": "高级系统设置增强工具（主题、网络与系统参数快捷配置）",
+    "type": "系统"
+  },
+  "luci-app-agent2api": {
+    "description": "将 AI Agent 服务转换为标准 API 接口的网关工具",
+    "type": "开发/AI"
+  },
+  "luci-app-agentflow": {
+    "description": "AI 智能体工作流编排与管理工具",
+    "type": "开发/AI"
+  },
+  "luci-app-airconnect": {
+    "description": "AirConnect 让老款 DLNA/UPnP 音箱支持 AirPlay 和 Chromecast 投屏",
+    "type": "下载/媒体"
+  },
+  "luci-app-airplay2": {
+    "description": "AirPlay 2 音频接收服务，将路由器/音箱变为苹果无线音频接收端",
+    "type": "下载/媒体"
+  },
+  "luci-app-aliddns": {
+    "description": "阿里云域名动态解析（AliDDNS）客户端",
+    "type": "网络"
+  },
+  "luci-app-aliyundrive-webdav": {
+    "description": "阿里云盘 WebDAV 服务，将阿里云盘挂载为本地网络磁盘",
+    "type": "存储/文件"
+  },
+  "luci-app-alpha-config": {
+    "description": "Alpha 主题的个性化外观与选项配置插件",
+    "type": "主题"
+  },
+  "luci-app-alwaysonline": {
+    "description": "保持设备/校园网或热点持续在线的保活插件",
+    "type": "网络"
+  },
+  "luci-app-amule": {
+    "description": "aMule eDonkey/Kad P2P 文件下载客户端",
+    "type": "下载/媒体"
+  },
+  "luci-app-antiblock": {
+    "description": "通过路由与 DNS 分流绕过网络封锁的 AntiBlock 插件",
+    "type": "代理"
+  },
+  "luci-app-ap-modem": {
+    "description": "AP 模式与 4G/5G 蜂窝调制解调器协同管理工具",
+    "type": "通信/蜂窝网络"
+  },
+  "luci-app-apfree-wifidog": {
+    "description": "ApFree WiFiDog 无线热点 Portal 认证与流控插件",
+    "type": "网络"
+  },
+  "luci-app-apinger": {
+    "description": "多目标网络延迟、丢包率探测与报警工具",
+    "type": "监控"
+  },
+  "luci-app-arcadia": {
+    "description": "Arcadia 脚本与定时任务一体化运维面板",
+    "type": "工具"
+  },
+  "luci-app-argone-config": {
+    "description": "Argone 主题的个性化配置插件",
+    "type": "主题"
+  },
+  "luci-app-arpbind": {
+    "description": "IP 与 MAC 地址静态 ARP 绑定，防止 ARP 欺骗",
+    "type": "网络"
+  },
+  "luci-app-at-socat": {
+    "description": "通过 socat 转发并向蜂窝模组发送 AT 指令的工具",
+    "type": "通信/蜂窝网络"
+  },
+  "luci-app-atcommands": {
+    "description": "向 4G/5G 通信模组发送并调试 AT 指令的网页界面",
+    "type": "通信/蜂窝网络"
+  },
+  "luci-app-atinout": {
+    "description": "基于 atinout 的蜂窝模组 AT 指令交互测试工具",
+    "type": "通信/蜂窝网络"
+  },
+  "luci-app-attendedsysupgrade": {
+    "description": "在线定制并自动升级 OpenWrt 固件（保留已装插件）",
+    "type": "系统"
+  },
+  "luci-app-aurora-config": {
+    "description": "Aurora 主题的个性化配置插件",
+    "type": "主题"
+  },
+  "luci-app-autoipsetadder": {
+    "description": "自动检测域名/IP 并添加到 ipset 集合以供分流使用",
+    "type": "网络"
+  },
+  "luci-app-autoreboot": {
+    "description": "按计划时间定时自动重启路由器",
+    "type": "系统"
+  },
+  "luci-app-autorepeater": {
+    "description": "Wi-Fi 中继掉线自动重连与扫描切换工具",
+    "type": "网络"
+  },
+  "luci-app-autoshell": {
+    "description": "自动执行 Shell 脚本或任务维护的工具",
+    "type": "系统"
+  },
+  "luci-app-babeld": {
+    "description": "Babel 动态距离矢量路由协议（适用于 Mesh 组网）",
+    "type": "网络"
+  },
+  "luci-app-baidudrive": {
+    "description": "百度网盘相关挂载或下载管理插件",
+    "type": "存储/文件"
+  },
+  "luci-app-baidupcs-web": {
+    "description": "百度网盘 Web 客户端（BaiduPCS-Go 网页版）",
+    "type": "存储/文件"
+  },
+  "luci-app-bandix": {
+    "description": "基于 eBPF 的局域网设备实时带宽监控与历史流量统计插件",
+    "type": "监控"
+  },
+  "luci-app-banip": {
+    "description": "BanIP 防火墙插件，按黑名单自动封禁恶意 IP/网段",
+    "type": "安全"
+  },
+  "luci-app-banmac-ipt": {
+    "description": "基于 iptables 的按 MAC 地址封禁设备上网插件",
+    "type": "安全"
+  },
+  "luci-app-banmac-nft": {
+    "description": "基于 nftables 的按 MAC 地址封禁设备上网插件",
+    "type": "安全"
+  },
+  "luci-app-bcp38": {
+    "description": "BCP38 反 IP 欺骗防火墙规则配置工具",
+    "type": "安全"
+  },
+  "luci-app-beardropper": {
+    "description": "监控 SSH/Dropbear 登录日志并自动封禁暴力破解 IP",
+    "type": "安全"
+  },
+  "luci-app-bird-babel": {
+    "description": "基于 BIRD 路由套件的 Babel 动态路由协议管理界面",
+    "type": "网络"
+  },
+  "luci-app-bitsrunlogin-go": {
+    "description": "高校深澜（Srun/Bitsrun）校园网自动登录认证客户端",
+    "type": "校园网/认证"
+  },
+  "luci-app-bmx7": {
+    "description": "BMX7 无线 Mesh 网状网络动态路由协议管理界面",
+    "type": "网络"
+  },
+  "luci-app-bridge": {
+    "description": "网络桥接（Bridge）接口快捷配置与管理工具",
+    "type": "网络"
+  },
+  "luci-app-broadbandacc": {
+    "description": "宽带提速助手（如电信/联通宽带提速插件）",
+    "type": "网络"
+  },
+  "luci-app-caddy": {
+    "description": "Caddy 现代 Web 服务器与自动 HTTPS 反向代理管理界面",
+    "type": "网络"
+  },
+  "luci-app-campusnet": {
+    "description": "高校校园网自动认证与保活登录工具",
+    "type": "校园网/认证"
+  },
+  "luci-app-casx": {
+    "description": "CASX 代理/认证辅助工具插件",
+    "type": "网络"
+  },
+  "luci-app-cd8021x": {
+    "description": "802.1X 有线校园网/企业网认证客户端",
+    "type": "校园网/认证"
+  },
+  "luci-app-cellled": {
+    "description": "根据蜂窝网络信号强度/状态控制路由器 LED 指示灯",
+    "type": "通信/蜂窝网络"
+  },
+  "luci-app-cellularstatus": {
+    "description": "查看 4G/5G 蜂窝网络信号参数、频段与连接状态",
+    "type": "通信/蜂窝网络"
+  },
+  "luci-app-change-mac": {
+    "description": "快捷修改或随机化路由器网口 MAC 地址的工具",
+    "type": "网络"
+  },
+  "luci-app-chatgpt-web": {
+    "description": "本地部署的 ChatGPT Web 对话界面管理插件",
+    "type": "开发/AI"
+  },
+  "luci-app-chinadns": {
+    "description": "ChinaDNS 防 DNS 污染与国内外域名智能分流工具",
+    "type": "DNS/去广告"
+  },
+  "luci-app-chinadns-ng": {
+    "description": "ChinaDNS-NG 新一代高性能 DNS 分流与防污染工具",
+    "type": "DNS/去广告"
+  },
+  "luci-app-chinesesubfinder": {
+    "description": "ChineseSubFinder 自动化中文字幕下载与刮削工具",
+    "type": "下载/媒体"
+  },
+  "luci-app-chongyoung": {
+    "description": "重邮等高校校园网自动认证登录插件",
+    "type": "校园网/认证"
+  },
+  "luci-app-chongyoung2.0": {
+    "description": "重邮校园网 2.0 新版自动认证登录插件",
+    "type": "校园网/认证"
+  },
+  "luci-app-chrony": {
+    "description": "Chrony 高精度 NTP 网络时间同步服务管理界面",
+    "type": "系统"
+  },
+  "luci-app-cjdns": {
+    "description": "cjdns 加密 IPv6 Mesh 点对点组网协议管理界面",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-clamav": {
+    "description": "ClamAV 开源杀毒引擎与定时病毒扫描管理界面",
+    "type": "安全"
+  },
+  "luci-app-clash": {
+    "description": "Clash 代理客户端基础图形化管理界面",
+    "type": "代理"
+  },
+  "luci-app-clashoo": {
+    "description": "Clashoo 定制版 Clash 代理客户端管理界面",
+    "type": "代理"
+  },
+  "luci-app-claude-code": {
+    "description": "Claude Code AI 编程助手运行与管理插件",
+    "type": "开发/AI"
+  },
+  "luci-app-clouddrive2": {
+    "description": "CloudDrive2 多云盘统一挂载工具管理界面",
+    "type": "存储/文件"
+  },
+  "luci-app-cloudflared": {
+    "description": "Cloudflare Tunnel (cloudflared) 零信任内网穿透客户端",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-cloudflarespeedtest": {
+    "description": "Cloudflare CDN 节点延迟与速度自动优选测速工具",
+    "type": "网络"
+  },
+  "luci-app-cloudreve": {
+    "description": "Cloudreve 支持多存储策略的开源网盘系统管理界面",
+    "type": "存储/文件"
+  },
+  "luci-app-codeserver": {
+    "description": "code-server 网页版 VS Code 在线开发环境",
+    "type": "开发/AI"
+  },
+  "luci-app-codex": {
+    "description": "Codex AI 编程与辅助工具管理插件",
+    "type": "开发/AI"
+  },
+  "luci-app-control-timewol": {
+    "description": "按计划时间表自动发送局域网唤醒（WOL）指令",
+    "type": "工具"
+  },
+  "luci-app-control-webrestriction": {
+    "description": "基于黑/白名单限制局域网设备的网页与访问行为",
+    "type": "安全"
+  },
+  "luci-app-control-weburl": {
+    "description": "基于 URL 关键词过滤和拦截指定设备访问的网页",
+    "type": "安全"
+  },
+  "luci-app-coovachilli": {
+    "description": "CoovaChilli 无线热点认证计费与 Captive Portal 网关",
+    "type": "网络"
+  },
+  "luci-app-coredns": {
+    "description": "CoreDNS 插件化可扩展 DNS 服务器管理界面",
+    "type": "DNS/去广告"
+  },
+  "luci-app-cpe": {
+    "description": "5G/4G CPE 蜂窝无线路由器综合状态与设置管理界面",
+    "type": "通信/蜂窝网络"
+  },
+  "luci-app-cpu-perf": {
+    "description": "CPU 频率缩放策略与性能模式调节工具",
+    "type": "系统"
+  },
+  "luci-app-cpu-status": {
+    "description": "在状态页实时显示多核 CPU 占用率与频率图表",
+    "type": "监控"
+  },
+  "luci-app-cpu-status-mini": {
+    "description": "轻量级迷你 CPU 占用率状态显示插件",
+    "type": "监控"
+  },
+  "luci-app-cpulimit": {
+    "description": "限制指定后台进程的 CPU 最大占用百分比",
+    "type": "系统"
+  },
+  "luci-app-cqustdotnet": {
+    "description": "重庆科技学院等校园网 .NET 认证客户端",
+    "type": "校园网/认证"
+  },
+  "luci-app-crossdesk": {
+    "description": "CrossDesk 开源跨平台远程桌面服务管理插件",
+    "type": "工具"
+  },
+  "luci-app-crowdsec-firewall-bouncer": {
+    "description": "CrowdSec 协作式安全防护防火墙拦截器",
+    "type": "安全"
+  },
+  "luci-app-csshnpd": {
+    "description": "CSshNPD 代理/穿透或 SSH 辅助网络守护进程界面",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-cupsd": {
+    "description": "CUPS 网络打印服务器管理界面，支持多平台共享打印",
+    "type": "工具"
+  },
+  "luci-app-dae": {
+    "description": "dae 基于 eBPF 的高性能 Linux 透明代理管理工具",
+    "type": "代理"
+  },
+  "luci-app-daed": {
+    "description": "daed（dae Dashboard）现代 Web 图形化管理面板",
+    "type": "代理"
+  },
+  "luci-app-daed-next": {
+    "description": "daed-next 新一代 daed 代理面板管理插件",
+    "type": "代理"
+  },
+  "luci-app-daede": {
+    "description": "daede 增强定制版 dae 透明代理管理界面",
+    "type": "代理"
+  },
+  "luci-app-dawn": {
+    "description": "DAWN 分布式 Wi-Fi 快速漫游（802.11k/v/r）控制工具",
+    "type": "网络"
+  },
+  "luci-app-ddns-go": {
+    "description": "ddns-go 简单易用且支持多家服务商的动态域名解析工具",
+    "type": "网络"
+  },
+  "luci-app-ddnsto": {
+    "description": "DDNSTO 基于域名映射的快速内网穿透与远程管理服务",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-demon": {
+    "description": "节点小宝/Demon 远程访问与异地组网插件",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-design-config": {
+    "description": "Design 主题的个性化外观与选项配置插件",
+    "type": "主题"
+  },
+  "luci-app-device-gateway": {
+    "description": "物联网或局域网设备网关统一管理插件",
+    "type": "智能家居/应用"
+  },
+  "luci-app-disks-info": {
+    "description": "查看硬盘 S.M.A.R.T. 健康信息、通电时间、温度等状态",
+    "type": "存储/文件"
+  },
+  "luci-app-dns-forwarder": {
+    "description": "轻量级 DNS 转发器（TCP/UDP 查询转发）",
+    "type": "DNS/去广告"
+  },
+  "luci-app-dnscrypt-proxy2": {
+    "description": "DNSCrypt-Proxy v2 加密 DNS 解析客户端（支持 DoH/DNSCrypt）",
+    "type": "DNS/去广告"
+  },
+  "luci-app-dnsfilter": {
+    "description": "基于 DNS 的广告拦截、恶意域名与内容过滤插件",
+    "type": "DNS/去广告"
+  },
+  "luci-app-dnsforwarder": {
+    "description": "支持 TCP 隧道和缓存的 DNSForwarder 转发工具",
+    "type": "DNS/去广告"
+  },
+  "luci-app-dnsleaktest": {
+    "description": "DNS 泄露检测工具，检查当前 DNS 查询是否存在泄露",
+    "type": "DNS/去广告"
+  },
+  "luci-app-dnsmasq-ipset": {
+    "description": "为 dnsmasq 快捷管理域名与 ipset 集合的绑定规则",
+    "type": "DNS/去广告"
+  },
+  "luci-app-dnspod": {
+    "description": "腾讯云 DNSPod 动态域名解析客户端",
+    "type": "网络"
+  },
+  "luci-app-dnsproxy": {
+    "description": "AdGuard DNSProxy 多协议加密 DNS 转发代理服务",
+    "type": "DNS/去广告"
+  },
+  "luci-app-dockergo": {
+    "description": "轻量级 Docker 容器管理快捷插件",
+    "type": "Docker/虚拟化"
+  },
+  "luci-app-dockermanager": {
+    "description": "Docker 容器管理面板插件",
+    "type": "Docker/虚拟化"
+  },
+  "luci-app-dogcom": {
+    "description": "Dr.COM 校园网认证客户端（Dogcom）",
+    "type": "校园网/认证"
+  },
+  "luci-app-domain-proxy": {
+    "description": "基于域名的 HTTP/TLS 反向代理与分流工具",
+    "type": "网络"
+  },
+  "luci-app-dpanel": {
+    "description": "DPanel 轻量级 Docker 可视化管理面板",
+    "type": "Docker/虚拟化"
+  },
+  "luci-app-drawio": {
+    "description": "自托管 Draw.io 在线流程图与架构图绘制工具",
+    "type": "工具"
+  },
+  "luci-app-droidmodem": {
+    "description": "安卓手机 USB 共享网络/蜂窝调制解调器管理插件",
+    "type": "通信/蜂窝网络"
+  },
+  "luci-app-droidnet": {
+    "description": "DroidNet 安卓设备网络桥接与辅助管理工具",
+    "type": "通信/蜂窝网络"
+  },
+  "luci-app-dsvpn": {
+    "description": "DSVPN 极简轻量级安全 VPN 客户端/服务端",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-dufs": {
+    "description": "Dufs 轻量级跨平台文件服务器（支持 WebDAV/上传下载）",
+    "type": "存储/文件"
+  },
+  "luci-app-dump1090": {
+    "description": "Dump1090 ADS-B 飞机航班无线电信号接收与解码展示界面",
+    "type": "工具"
+  },
+  "luci-app-dynv6": {
+    "description": "dynv6 免费动态域名解析（IPv4/IPv6）客户端",
+    "type": "网络"
+  },
+  "luci-app-easyconfig-transfer": {
+    "description": "在不同 OpenWrt 固件间轻松迁移/导入导出配置文件",
+    "type": "系统"
+  },
+  "luci-app-easymesh": {
+    "description": "EasyMesh 无线路由器一键 Mesh 组网配置界面",
+    "type": "网络"
+  },
+  "luci-app-easytier-next": {
+    "description": "EasyTier Next 新一代去中心化异地组网 VPN 管理界面",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-easyupdate": {
+    "description": "一键在线检查并更新路由器固件的工具",
+    "type": "系统"
+  },
+  "luci-app-einat": {
+    "description": "基于 eBPF 的高性能全锥形 NAT（Full Cone NAT）工具",
+    "type": "网络"
+  },
+  "luci-app-email": {
+    "description": "路由器系统邮件通知与 SMTP 发信服务配置界面",
+    "type": "系统"
+  },
+  "luci-app-emby": {
+    "description": "Emby 私人媒体服务器部署与管理界面",
+    "type": "下载/媒体"
+  },
+  "luci-app-eoip": {
+    "description": "EoIP（Ethernet over IP）二层以太网隧道管理工具",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-eqos": {
+    "description": "Easy QoS 按设备 IP 限制上传和下载最大带宽速率",
+    "type": "网络"
+  },
+  "luci-app-eqosplus": {
+    "description": "增强版 Easy QoS，支持按 IP/MAC 和时间段进行带宽限速",
+    "type": "网络"
+  },
+  "luci-app-example": {
+    "description": "LuCI 插件开发示例模板包",
+    "type": "开发/AI"
+  },
+  "luci-app-excalidraw": {
+    "description": "自托管 Excalidraw 手绘风格白板绘图工具",
+    "type": "工具"
+  },
+  "luci-app-fancontrol": {
+    "description": "根据 CPU 或硬盘温度自动调节散热风扇转速",
+    "type": "系统"
+  },
+  "luci-app-fastnet": {
+    "description": "Fastnet 轻量级局域网与外网测速工具",
+    "type": "监控"
+  },
+  "luci-app-fchomo": {
+    "description": "基于 Mihomo (Clash.Meta) 内核的轻量代理管理界面",
+    "type": "代理"
+  },
+  "luci-app-feishuvpn": {
+    "description": "飞书/定制内网 VPN 连接管理插件",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-fileassistant": {
+    "description": "轻量级网页端文件助手，支持浏览、编辑、上传和下载",
+    "type": "存储/文件"
+  },
+  "luci-app-filebrowser": {
+    "description": "FileBrowser 现代化网页文件管理器与分享工具",
+    "type": "存储/文件"
+  },
+  "luci-app-filebrowser-go": {
+    "description": "Go 语言版 FileBrowser 网页文件管理器",
+    "type": "存储/文件"
+  },
+  "luci-app-filebrowser-q": {
+    "description": "定制轻量版 FileBrowser 文件管理器",
+    "type": "存储/文件"
+  },
+  "luci-app-filemanager": {
+    "description": "OpenWrt 官方/新版 LuCI 内置网页文件管理器",
+    "type": "存储/文件"
+  },
+  "luci-app-firewall": {
+    "description": "OpenWrt 防火墙规则、端口转发、区域与流量控制管理界面",
+    "type": "安全"
+  },
+  "luci-app-floatip": {
+    "description": "高可用浮动虚拟 IP（VIP/Failover）管理插件",
+    "type": "网络"
+  },
+  "luci-app-fogvdn": {
+    "description": "FogVDN 分布式节点网络与加速服务管理界面",
+    "type": "网络"
+  },
+  "luci-app-forcedata": {
+    "description": "强制路由/流量重定向与数据转发控制插件",
+    "type": "网络"
+  },
+  "luci-app-fullconenat": {
+    "description": "全锥形 NAT（Full Cone NAT）加速开关，提升游戏/P2P 连通性",
+    "type": "网络"
+  },
+  "luci-app-fusiontunx": {
+    "description": "FusionTunX 融合隧道/多路内网穿透与加速工具",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-fwknopd": {
+    "description": "单包授权（SPA）端口敲门安全防护守护进程",
+    "type": "安全"
+  },
+  "luci-app-ghttpd": {
+    "description": "ghttpd 轻量级 HTTP 静态文件 Web 服务器",
+    "type": "网络"
+  },
+  "luci-app-glorytun-tcp": {
+    "description": "Glorytun TCP 多路径聚合加密 VPN 隧道",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-glorytun-udp": {
+    "description": "Glorytun UDP 多路径聚合加密 VPN 隧道",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-go-aliyundrive-webdav": {
+    "description": "Go 版阿里云盘 WebDAV 挂载服务",
+    "type": "存储/文件"
+  },
+  "luci-app-gobinetmodem": {
+    "description": "GobiNet 驱动类 4G/5G 蜂窝模组状态与拨号管理界面",
+    "type": "通信/蜂窝网络"
+  },
+  "luci-app-gogs": {
+    "description": "Gogs 轻量级自托管 Git 代码仓库服务管理界面",
+    "type": "开发/AI"
+  },
+  "luci-app-gost": {
+    "description": "GOST 多功能安全隧道与多协议代理转发工具",
+    "type": "代理"
+  },
+  "luci-app-gpioled": {
+    "description": "自定义控制路由器 GPIO 引脚连接的 LED 指示灯",
+    "type": "系统"
+  },
+  "luci-app-gps": {
+    "description": "GPS 卫星定位模组状态、经纬度与时间同步监控工具",
+    "type": "通信/蜂窝网络"
+  },
+  "luci-app-gpsysupgrade": {
+    "description": "在线自动检测、下载并升级定制固件（保留配置）",
+    "type": "系统"
+  },
+  "luci-app-guest-wifi": {
+    "description": "一键创建与隔离访客专用的 Guest Wi-Fi 无线网络",
+    "type": "网络"
+  },
+  "luci-app-haproxy-tcp": {
+    "description": "HAProxy TCP/HTTP 负载均衡与反向代理管理界面",
+    "type": "网络"
+  },
+  "luci-app-heimdall": {
+    "description": "Heimdall 自托管应用导航面板/仪表盘",
+    "type": "智能家居/应用"
+  },
+  "luci-app-hermes": {
+    "description": "Hermes 消息推送或代理/应用管理插件",
+    "type": "工具"
+  },
+  "luci-app-homebox": {
+    "description": "HomeBox 局域网带宽与网络性能自建测速工具",
+    "type": "监控"
+  },
+  "luci-app-homebridge": {
+    "description": "Homebridge 将非 HomeKit 智能设备接入苹果家庭平台",
+    "type": "智能家居/应用"
+  },
+  "luci-app-homeredirect": {
+    "description": "家庭网络端口/域名智能重定向与导航工具",
+    "type": "网络"
+  },
+  "luci-app-honk": {
+    "description": "Honk 轻量级应用/网络服务管理插件",
+    "type": "工具"
+  },
+  "luci-app-htreader": {
+    "description": "网页端轻量级电子书/文本阅读器插件",
+    "type": "下载/媒体"
+  },
+  "luci-app-hypermodem": {
+    "description": "HyperModem 高级 4G/5G 蜂窝调制解调器管理界面",
+    "type": "通信/蜂窝网络"
+  },
+  "luci-app-iconhub": {
+    "description": "IconHub 导航/容器应用图标管理库插件",
+    "type": "工具"
+  },
+  "luci-app-ifb-shaper": {
+    "description": "基于 IFB 虚拟网卡的上下行流量整形与限速工具",
+    "type": "网络"
+  },
+  "luci-app-ikev2-manager": {
+    "description": "IKEv2/IPsec VPN 服务端与客户端证书管理工具",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-ikoolproxy": {
+    "description": "iKoolProxy 网页广告过滤与 HTTPS 证书管理插件",
+    "type": "DNS/去广告"
+  },
+  "luci-app-immich": {
+    "description": "Immich 自托管高性能私人相册与视频备份平台",
+    "type": "下载/媒体"
+  },
+  "luci-app-interfaces-statistics": {
+    "description": "各网络接口实时速率与历史流量统计图表",
+    "type": "监控"
+  },
+  "luci-app-internet-detector": {
+    "description": "持续检测互联网连通性并在状态变化时执行动作",
+    "type": "监控"
+  },
+  "luci-app-iperf": {
+    "description": "iPerf3 网络吞吐量与带宽性能测试工具",
+    "type": "监控"
+  },
+  "luci-app-ipinfo": {
+    "description": "查看当前公网 IP 地址、归属地及 ISP 运营商信息",
+    "type": "网络"
+  },
+  "luci-app-ipsec-server": {
+    "description": "IPsec VPN 服务端配置界面（支持手机/电脑原生连接）",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-ipsec-vpnd": {
+    "description": "轻量级 IPsec VPN（IKEv1/XAuth）服务端管理插件",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-iptvhelper": {
+    "description": "IPTV 组播路由、防火墙及 VLAN 快捷配置助手",
+    "type": "网络"
+  },
+  "luci-app-irqbalance": {
+    "description": "IRQBalance 多核 CPU 中断负载均衡优化工具",
+    "type": "系统"
+  },
+  "luci-app-istoredup": {
+    "description": "iStore 应用商店环境备份与迁移工具",
+    "type": "系统"
+  },
+  "luci-app-istoreenhance": {
+    "description": "iStore 应用商店下载加速与网络增强插件",
+    "type": "系统"
+  },
+  "luci-app-istorego": {
+    "description": "iStoreGo 轻量级应用中心与扩展工具",
+    "type": "系统"
+  },
+  "luci-app-istorepanel": {
+    "description": "iStorePanel 服务器/容器可视化运维管理面板",
+    "type": "系统"
+  },
+  "luci-app-istorerouter": {
+    "description": "iStoreRouter 路由功能与向导集成管理插件",
+    "type": "系统"
+  },
+  "luci-app-ittools": {
+    "description": "IT-Tools 开发者常用在线小工具合集",
+    "type": "开发/AI"
+  },
+  "luci-app-jackett": {
+    "description": "Jackett 种子索引器聚合代理工具（配合 Sonarr/Radarr 使用）",
+    "type": "下载/媒体"
+  },
+  "luci-app-jederproxy": {
+    "description": "JederProxy 多协议轻量代理与转发工具",
+    "type": "代理"
+  },
+  "luci-app-jellyfin": {
+    "description": "Jellyfin 开源私人媒体中心服务器管理界面",
+    "type": "下载/媒体"
+  },
+  "luci-app-kaiplus": {
+    "description": "KaiPlus 游戏加速/网络优化辅助插件",
+    "type": "网络"
+  },
+  "luci-app-keepalived": {
+    "description": "Keepalived 高可用性（VRRP 虚拟 IP 主备切换）管理工具",
+    "type": "网络"
+  },
+  "luci-app-kimi": {
+    "description": "Kimi AI 助手相关接入与管理插件",
+    "type": "开发/AI"
+  },
+  "luci-app-kodexplorer": {
+    "description": "可道云 KodExplorer 网页端私有云盘与文档管理工具",
+    "type": "存储/文件"
+  },
+  "luci-app-lanraragi": {
+    "description": "LANraragi 漫画/电子书归档与网页阅读服务器",
+    "type": "下载/媒体"
+  },
+  "luci-app-ledtrig-rssi": {
+    "description": "将 LED 指示灯绑定到无线信号强度（RSSI）状态",
+    "type": "系统"
+  },
+  "luci-app-ledtrig-switch": {
+    "description": "将 LED 指示灯绑定到交换机网口连接状态",
+    "type": "系统"
+  },
+  "luci-app-ledtrig-usbport": {
+    "description": "将 LED 指示灯绑定到 USB 接口挂载/活动状态",
+    "type": "系统"
+  },
+  "luci-app-librespeed": {
+    "description": "LibreSpeed 自托管无 Flash/无广告 HTML5 网速测试工具",
+    "type": "监控"
+  },
+  "luci-app-libreswan": {
+    "description": "Libreswan IPsec VPN 协议栈配置与管理界面",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-lingtigameacc": {
+    "description": "灵缇游戏加速器（小写包名）路由器端插件",
+    "type": "游戏加速"
+  },
+  "luci-app-linkease": {
+    "description": "易有云（LinkEase）远程文件同步与内网穿透服务",
+    "type": "存储/文件"
+  },
+  "luci-app-linkeasefull": {
+    "description": "易有云完整版（含扩展服务）管理界面",
+    "type": "存储/文件"
+  },
+  "luci-app-linkeasefull-embed": {
+    "description": "易有云完整版嵌入式整合管理界面",
+    "type": "存储/文件"
+  },
+  "luci-app-lite-watchdog": {
+    "description": "轻量级网络看门狗，断网检测并自动恢复",
+    "type": "系统"
+  },
+  "luci-app-lldpd": {
+    "description": "LLDP 链路层发现协议，方便识别拓扑中相连的网络设备",
+    "type": "网络"
+  },
+  "luci-app-log-viewer": {
+    "description": "在网页端实时查看、筛选与搜索系统及内核日志",
+    "type": "系统"
+  },
+  "luci-app-lorawan-basicstation": {
+    "description": "LoRaWAN Basic Station 物联网网关管理界面",
+    "type": "智能家居/应用"
+  },
+  "luci-app-lucky": {
+    "description": "Lucky 集 DDNS、反向代理、端口转发、SSL 证书于一体的网络工具",
+    "type": "网络"
+  },
+  "luci-app-lxc": {
+    "description": "LXC 轻量级 Linux 系统容器创建与管理界面",
+    "type": "Docker/虚拟化"
+  },
+  "luci-app-mac": {
+    "description": "MAC 地址查看、修改或随机生成工具",
+    "type": "网络"
+  },
+  "luci-app-mail": {
+    "description": "邮件服务/通知配置界面",
+    "type": "系统"
+  },
+  "luci-app-maofan": {
+    "description": "猫饭定制增强配置插件",
+    "type": "系统"
+  },
+  "luci-app-memos": {
+    "description": "Memos 轻量级开源碎片化笔记与备忘录服务",
+    "type": "工具"
+  },
+  "luci-app-mentohust": {
+    "description": "MentoHUST 锐捷/赛尔等高校校园网认证客户端",
+    "type": "校园网/认证"
+  },
+  "luci-app-mergerfs": {
+    "description": "MergerFS 将多块硬盘合并为单一虚拟存储池的管理界面",
+    "type": "存储/文件"
+  },
+  "luci-app-mfun": {
+    "description": "MFUN 综合影音/存储服务管理界面",
+    "type": "下载/媒体"
+  },
+  "luci-app-microsocks": {
+    "description": "MicroSocks 超轻量级多线程 SOCKS5 代理服务器",
+    "type": "代理"
+  },
+  "luci-app-minieap": {
+    "description": "MiniEAP 可扩展的 802.1X 校园网认证客户端",
+    "type": "校园网/认证"
+  },
+  "luci-app-miniproxy": {
+    "description": "MiniProxy 轻量级代理转发工具",
+    "type": "代理"
+  },
+  "luci-app-mise": {
+    "description": "Mise 开发环境与多语言版本管理工具",
+    "type": "开发/AI"
+  },
+  "luci-app-mlvpn": {
+    "description": "MLVPN 多链路聚合 VPN 隧道工具",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-mmconfig": {
+    "description": "ModemManager 蜂窝模组配置与状态管理界面",
+    "type": "通信/蜂窝网络"
+  },
+  "luci-app-mnh": {
+    "description": "MNH 网络辅助与节点管理工具",
+    "type": "网络"
+  },
+  "luci-app-modem": {
+    "description": "4G/5G 蜂窝通信模组拨号、频段与状态综合管理插件",
+    "type": "通信/蜂窝网络"
+  },
+  "luci-app-modemband": {
+    "description": "锁定或切换 4G/5G 蜂窝模组的通信频段（Band）",
+    "type": "通信/蜂窝网络"
+  },
+  "luci-app-modeminfo": {
+    "description": "实时监控蜂窝模组温度、信号、运营商及网络模式",
+    "type": "通信/蜂窝网络"
+  },
+  "luci-app-momo": {
+    "description": "Momo 基于 sing-box 内核的轻量级透明代理插件",
+    "type": "代理"
+  },
+  "luci-app-mosquitto": {
+    "description": "Mosquitto 轻量级 MQTT 物联网消息代理服务器",
+    "type": "智能家居/应用"
+  },
+  "luci-app-mproxy": {
+    "description": "MProxy 轻量级 HTTP/HTTPS 代理工具",
+    "type": "代理"
+  },
+  "luci-app-mptcp": {
+    "description": "MPTCP 多路径 TCP 聚合传输配置与状态界面",
+    "type": "网络"
+  },
+  "luci-app-msd_lite": {
+    "description": "msd_lite 高性能轻量级组播转单播（IPTV）服务",
+    "type": "网络"
+  },
+  "luci-app-mtphotos": {
+    "description": "MT Photos 面向家庭与 NAS 的智能相册管理工具",
+    "type": "下载/媒体"
+  },
+  "luci-app-multiaccountdial": {
+    "description": "多宽带账号并发拨号与负载均衡管理工具",
+    "type": "网络"
+  },
+  "luci-app-music-remote-center": {
+    "description": "音乐遥控中心，集中控制本地及网络音乐播放器",
+    "type": "下载/媒体"
+  },
+  "luci-app-mwan3": {
+    "description": "MWAN3 多 WAN 口负载均衡、故障转移与策略路由工具",
+    "type": "网络"
+  },
+  "luci-app-mwan3-ledhelper-nft": {
+    "description": "基于 nftables 的 MWAN3 线路状态 LED 指示灯助手",
+    "type": "网络"
+  },
+  "luci-app-mwan3helper": {
+    "description": "MWAN3 多线负载与分流规则辅助配置工具",
+    "type": "网络"
+  },
+  "luci-app-my-dnshelper": {
+    "description": "DNS 防污染与分流辅助配置工具",
+    "type": "DNS/去广告"
+  },
+  "luci-app-mymind": {
+    "description": "MyMind 个人知识库/笔记/思维导图应用管理插件",
+    "type": "工具"
+  },
+  "luci-app-n2n": {
+    "description": "N2N 去中心化二层 P2P 虚拟局域网 VPN 工具",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-nastools": {
+    "description": "NAStool 影音库自动化整理、订阅与刮削工具",
+    "type": "下载/媒体"
+  },
+  "luci-app-nat6-helper": {
+    "description": "IPv6 NAT6 配置助手，便于下级设备获取 IPv6 联网能力",
+    "type": "网络"
+  },
+  "luci-app-natmap": {
+    "description": "NATMap 利用 STUN 打洞将全锥形 NAT 端口暴露到公网",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-natmapt": {
+    "description": "NATMap 定时/增强版（支持 TCP/UDP 穿透）管理工具",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-navidrome": {
+    "description": "Navidrome 开源自托管个人音乐流媒体服务器",
+    "type": "下载/媒体"
+  },
+  "luci-app-neko": {
+    "description": "Neko 基于 Mihomo/Clash 的简洁现代代理管理面板",
+    "type": "代理"
+  },
+  "luci-app-nekobox": {
+    "description": "NekoBox 多核心（sing-box/Xray）图形化代理工具",
+    "type": "代理"
+  },
+  "luci-app-nettask": {
+    "description": "网络任务调度与自动化脚本执行工具",
+    "type": "网络"
+  },
+  "luci-app-netwizard": {
+    "description": "简洁的新手网络向导，快速完成主/旁路由模式配置",
+    "type": "网络"
+  },
+  "luci-app-nextcloud": {
+    "description": "Nextcloud 开源私有云盘与协同办公平台管理界面",
+    "type": "存储/文件"
+  },
+  "luci-app-nextdns": {
+    "description": "NextDNS 加密 DNS 解析与云端过滤客户端",
+    "type": "DNS/去广告"
+  },
+  "luci-app-nezha-agentv1": {
+    "description": "哪吒监控（Nezha）v1 客户端探针配置界面",
+    "type": "监控"
+  },
+  "luci-app-nfs": {
+    "description": "NFS（Network File System）Linux 网络文件共享服务",
+    "type": "存储/文件"
+  },
+  "luci-app-nft-qos": {
+    "description": "基于 nftables 的动态/静态带宽限速与流量优先控制",
+    "type": "网络"
+  },
+  "luci-app-nginx-manager": {
+    "description": "Nginx 虚拟主机、反向代理与证书图形化管理工具",
+    "type": "网络"
+  },
+  "luci-app-nginx-pingos": {
+    "description": "集成 RTMP/HLS 流媒体模块的 Nginx PingOS 管理界面",
+    "type": "下载/媒体"
+  },
+  "luci-app-ngrokc": {
+    "description": "Ngrok 内网穿透客户端管理界面",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-nikki": {
+    "description": "Nikki 基于 Mihomo (Clash.Meta) 内核的现代代理插件",
+    "type": "代理"
+  },
+  "luci-app-njitclient": {
+    "description": "NJIT 南京工业大学等高校 802.1X 校园网客户端",
+    "type": "校园网/认证"
+  },
+  "luci-app-nodogsplash": {
+    "description": "Nodogsplash 轻量级无线热点 Captive Portal 认证页面",
+    "type": "网络"
+  },
+  "luci-app-nps": {
+    "description": "NPS 轻量级高性能内网穿透客户端（npc）管理界面",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-nut": {
+    "description": "NUT（Network UPS Tools）UPS 不间断电源监控与保护服务",
+    "type": "系统"
+  },
+  "luci-app-nvr": {
+    "description": "网络视频录像机（NVR）监控摄像头管理与录像插件",
+    "type": "智能家居/应用"
+  },
+  "luci-app-oaf": {
+    "description": "OpenAppFilter 应用层过滤（家长控制，拦截抖音/游戏等 App）",
+    "type": "安全"
+  },
+  "luci-app-ocserv": {
+    "description": "OpenConnect VPN（AnyConnect 兼容）服务端管理界面",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-olsr": {
+    "description": "OLSR 无线 Mesh 动态路由协议配置与管理界面",
+    "type": "网络"
+  },
+  "luci-app-olsr-services": {
+    "description": "OLSR Mesh 网络中的本地服务发布与发现插件",
+    "type": "网络"
+  },
+  "luci-app-olsr-viz": {
+    "description": "OLSR Mesh 网络拓扑结构可视化展示插件",
+    "type": "网络"
+  },
+  "luci-app-omcproxy": {
+    "description": "轻量级 IGMP/MLD 组播代理服务（常用于 IPTV 转发）",
+    "type": "网络"
+  },
+  "luci-app-oneapi": {
+    "description": "One API 大语言模型接口聚合与统一分发管理平台",
+    "type": "开发/AI"
+  },
+  "luci-app-onekeyap": {
+    "description": "一键将路由器切换为无线 AP（接入点）模式的工具",
+    "type": "网络"
+  },
+  "luci-app-openai": {
+    "description": "OpenAI API 接入与对话服务管理插件",
+    "type": "开发/AI"
+  },
+  "luci-app-openclawmgr": {
+    "description": "OpenClaw AI 助手/工具管理面板插件",
+    "type": "开发/AI"
+  },
+  "luci-app-opencode": {
+    "description": "OpenCode AI 编程助手运行与管理插件",
+    "type": "开发/AI"
+  },
+  "luci-app-openlist": {
+    "description": "OpenList 多存储文件列表与网盘挂载服务（AList 分支）",
+    "type": "存储/文件"
+  },
+  "luci-app-openlist2": {
+    "description": "OpenList 2 新版多存储网盘挂载服务管理界面",
+    "type": "存储/文件"
+  },
+  "luci-app-openthread": {
+    "description": "OpenThread 物联网低功耗 Mesh 协议边界路由管理界面",
+    "type": "智能家居/应用"
+  },
+  "luci-app-openvpn-client": {
+    "description": "OpenVPN 客户端配置与连接管理界面",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-openvpn-server-client": {
+    "description": "集成服务端与客户端配置的 OpenVPN 综合管理界面",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-openwebui": {
+    "description": "Open WebUI 自托管大语言模型本地对话界面",
+    "type": "开发/AI"
+  },
+  "luci-app-openwisp": {
+    "description": "OpenWISP 开源无线网络集中云端管理客户端",
+    "type": "网络"
+  },
+  "luci-app-oscam": {
+    "description": "OSCam 数字电视/卫星电视解密共享服务管理界面",
+    "type": "下载/媒体"
+  },
+  "luci-app-ota": {
+    "description": "OTA 在线固件升级检测与一键更新工具",
+    "type": "系统"
+  },
+  "luci-app-oui": {
+    "description": "Oui 基于 Vue 的新一代 OpenWrt 网页管理界面插件",
+    "type": "系统"
+  },
+  "luci-app-owntone": {
+    "description": "OwnTone（原 forked-daapd）iTunes/DAAP/AirPlay 音乐服务器",
+    "type": "下载/媒体"
+  },
+  "luci-app-p910nd": {
+    "description": "p910nd 轻量级非缓存 USB 网络打印服务器",
+    "type": "工具"
+  },
+  "luci-app-package-manager": {
+    "description": "OpenWrt 新版网页端软件包（opkg/apk）管理界面",
+    "type": "系统"
+  },
+  "luci-app-packagesync": {
+    "description": "在多台 OpenWrt 设备间同步已安装软件包列表",
+    "type": "系统"
+  },
+  "luci-app-packet-capture": {
+    "description": "在网页端直接进行网络抓包并下载 pcap 文件分析",
+    "type": "监控"
+  },
+  "luci-app-pagekitec": {
+    "description": "PageKite 内网穿透客户端管理界面",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-parentcontrol": {
+    "description": "家长控制插件，限制儿童设备的上网时间与内容",
+    "type": "安全"
+  },
+  "luci-app-partexp": {
+    "description": "一键自动扩容路由器根目录或 Overlay 存储分区",
+    "type": "存储/文件"
+  },
+  "luci-app-passwall2": {
+    "description": "PassWall 2 新一代基于 Xray/sing-box 规则分流的代理插件",
+    "type": "代理"
+  },
+  "luci-app-pcimodem": {
+    "description": "PCIe 接口 4G/5G 蜂窝通信模组管理界面",
+    "type": "通信/蜂窝网络"
+  },
+  "luci-app-penpot": {
+    "description": "Penpot 开源 UI/UX 协作设计平台部署与管理界面",
+    "type": "工具"
+  },
+  "luci-app-pgyvpn": {
+    "description": "贝锐蒲公英异地组网 VPN 客户端管理界面",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-photoprism": {
+    "description": "PhotoPrism 基于 AI 的开源私人照片管理与索引平台",
+    "type": "下载/媒体"
+  },
+  "luci-app-phtunnel": {
+    "description": "贝锐花生壳（phtunnel）动态域名与内网穿透服务",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-picoclaw-ng": {
+    "description": "PicoClaw-NG 轻量 AI 助手/工具管理插件",
+    "type": "开发/AI"
+  },
+  "luci-app-pikpak-webdav": {
+    "description": "PikPak 网盘 WebDAV 挂载与访问服务",
+    "type": "存储/文件"
+  },
+  "luci-app-pingcontrol": {
+    "description": "定时 Ping 检测网络目标并在异常时执行恢复脚本",
+    "type": "监控"
+  },
+  "luci-app-plex": {
+    "description": "Plex 私人影音媒体服务器部署与管理界面",
+    "type": "下载/媒体"
+  },
+  "luci-app-portalbitrate": {
+    "description": "热点 Portal 认证用户的带宽与码率限制工具",
+    "type": "网络"
+  },
+  "luci-app-poweroffdevice": {
+    "description": "在网页管理界面增加安全的“关机”菜单按钮",
+    "type": "系统"
+  },
+  "luci-app-pppoe-relay": {
+    "description": "PPPoE 中继服务，允许内网设备直接穿透拨号",
+    "type": "网络"
+  },
+  "luci-app-pppoe-server": {
+    "description": "PPPoE 拨号认证服务器，用于管理下级宽带拨号接入",
+    "type": "网络"
+  },
+  "luci-app-pppwn": {
+    "description": "PPPwn（PS4 PPPoE 漏洞利用）网页端一键运行工具",
+    "type": "工具"
+  },
+  "luci-app-pptp-server": {
+    "description": "PPTP VPN 服务端配置与账号管理界面",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-pptpd": {
+    "description": "轻量级 PPTP VPN 守护进程（pptpd）管理界面",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-privoxy": {
+    "description": "Privoxy 具有高级过滤能力的非缓存 HTTP 代理服务器",
+    "type": "代理"
+  },
+  "luci-app-ps3netsrv": {
+    "description": "ps3netsrv 为 PS3 提供局域网 ISO/游戏文件挂载服务",
+    "type": "下载/媒体"
+  },
+  "luci-app-public-ip-monitor": {
+    "description": "实时监控公网 IP 变动并支持推送通知",
+    "type": "监控"
+  },
+  "luci-app-pushbot": {
+    "description": "PushBot 全能消息推送插件（微信/钉钉/Telegram/Bark 等）",
+    "type": "监控"
+  },
+  "luci-app-pve": {
+    "description": "Proxmox VE 虚拟化平台状态监控与快捷管理插件",
+    "type": "Docker/虚拟化"
+  },
+  "luci-app-qemu-vms": {
+    "description": "QEMU 虚拟机创建、运行与监控管理界面",
+    "type": "Docker/虚拟化"
+  },
+  "luci-app-qiyougamebooster": {
+    "description": "奇游联机宝/游戏加速器路由器端插件",
+    "type": "游戏加速"
+  },
+  "luci-app-qos-emong": {
+    "description": "Emong 版 QoS 流量控制与优先级管理插件",
+    "type": "网络"
+  },
+  "luci-app-qos-legacy": {
+    "description": "OpenWrt 传统版 QoS 流量控制与优先级调度界面",
+    "type": "网络"
+  },
+  "luci-app-qosify": {
+    "description": "基于 eBPF/CAKE 的零配置自动流量优先级（QoS）工具",
+    "type": "网络"
+  },
+  "luci-app-qosmate": {
+    "description": "QoSmate 现代 nftables 流量整形与游戏低延迟优化工具",
+    "type": "网络"
+  },
+  "luci-app-quarkopen": {
+    "description": "夸克网盘挂载或 WebDAV 开放访问管理插件",
+    "type": "存储/文件"
+  },
+  "luci-app-quickfile": {
+    "description": "QuickFile 极速轻量网页文件浏览与上传下载工具",
+    "type": "存储/文件"
+  },
+  "luci-app-quickstart": {
+    "description": "QuickStart 简易首页仪表盘、磁盘挂载与网络向导",
+    "type": "系统"
+  },
+  "luci-app-radicale3": {
+    "description": "Radicale 3 轻量级 CalDAV/CardDAV 日历与联系人同步服务器",
+    "type": "工具"
+  },
+  "luci-app-ramfree": {
+    "description": "在网页端一键释放路由器系统内存缓存",
+    "type": "系统"
+  },
+  "luci-app-redsocks": {
+    "description": "Redsocks 透明代理转发工具（将 TCP 流量转至 SOCKS/HTTP）",
+    "type": "代理"
+  },
+  "luci-app-redsocks2": {
+    "description": "Redsocks2 增强版透明代理转发与智能分流工具",
+    "type": "代理"
+  },
+  "luci-app-repeater": {
+    "description": "无线 Wi-Fi 中继（Repeater）快捷连接与配置工具",
+    "type": "网络"
+  },
+  "luci-app-routelink": {
+    "description": "RouteLink 路由互联与内网组网管理工具",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-routerdog": {
+    "description": "RouterDog 路由器运行状态看门狗与网络守护工具",
+    "type": "监控"
+  },
+  "luci-app-rp-pppoe-server": {
+    "description": "RP-PPPoE 服务端配置与拨号会话监控界面",
+    "type": "网络"
+  },
+  "luci-app-rtbwmon": {
+    "description": "实时带宽流量监控工具，按设备显示瞬时速率",
+    "type": "监控"
+  },
+  "luci-app-rtorrent": {
+    "description": "rTorrent 轻量高效终端 BT/PT 下载器网页管理界面",
+    "type": "下载/媒体"
+  },
+  "luci-app-rtp2httpd": {
+    "description": "RTP2HTTPD 将组播 RTP/IPTV 流转换为 HTTP 单播流",
+    "type": "网络"
+  },
+  "luci-app-runmynas": {
+    "description": "RunMyNAS 一键将路由器/软路由扩展为轻量 NAS 系统",
+    "type": "存储/文件"
+  },
+  "luci-app-rustdesk-server": {
+    "description": "RustDesk 开源远程桌面自建中继/ID 服务器管理界面",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-sakurafrp": {
+    "description": "SakuraFrp 樱花内网穿透客户端管理界面",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-school": {
+    "description": "校园网通用认证登录与防检测辅助插件",
+    "type": "校园网/认证"
+  },
+  "luci-app-scutclient": {
+    "description": "SCUTClient 华南理工大学等高校 Dr.COM 校园网客户端",
+    "type": "校园网/认证"
+  },
+  "luci-app-ser2net": {
+    "description": "ser2net 串口转网络（TCP/IP）透传服务管理界面",
+    "type": "工具"
+  },
+  "luci-app-serverchan": {
+    "description": "ServerChan 微信/多渠道路由器状态与设备上线推送插件",
+    "type": "监控"
+  },
+  "luci-app-sfp-info": {
+    "description": "实时读取并显示 SFP/SFP+ 光模块功率、温度、波长等信息",
+    "type": "监控"
+  },
+  "luci-app-shadowrt": {
+    "description": "ShadowRT 轻量级路由代理与流量转发插件",
+    "type": "代理"
+  },
+  "luci-app-shadowsocks": {
+    "description": "Shadowsocks（原版）加密代理客户端管理界面",
+    "type": "代理"
+  },
+  "luci-app-shadowsocks-libev": {
+    "description": "Shadowsocks-libev C 语言高性能代理客户端/服务端",
+    "type": "代理"
+  },
+  "luci-app-shadowsocks-rust": {
+    "description": "Shadowsocks-rust 高安全性 Rust 版代理客户端/服务端",
+    "type": "代理"
+  },
+  "luci-app-shadowvpn": {
+    "description": "ShadowVPN 轻量级加密 UDP VPN 隧道工具",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-shairplay": {
+    "description": "ShairPlay 轻量级 AirPlay 无线音频接收服务",
+    "type": "下载/媒体"
+  },
+  "luci-app-shanligong": {
+    "description": "山东理工大学等高校校园网认证登录客户端",
+    "type": "校园网/认证"
+  },
+  "luci-app-shortcutmenu": {
+    "description": "在 LuCI 顶部或主页添加常用插件的快捷方式菜单",
+    "type": "系统"
+  },
+  "luci-app-shunt": {
+    "description": "网络流量智能分流与路由规则管理插件",
+    "type": "网络"
+  },
+  "luci-app-smartinfo": {
+    "description": "硬盘 S.M.A.R.T. 健康度监测与预警信息展示",
+    "type": "存储/文件"
+  },
+  "luci-app-smartvpn": {
+    "description": "SmartVPN 基于域名/IP 规则的智能 VPN 分流工具",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-smbuser": {
+    "description": "快捷管理 Samba/SMB 共享账号、密码与目录权限",
+    "type": "存储/文件"
+  },
+  "luci-app-sms-tool": {
+    "description": "通过 4G/5G 蜂窝模组收发短信与 USSD 指令的工具",
+    "type": "通信/蜂窝网络"
+  },
+  "luci-app-sms-tool-js": {
+    "description": "新版 JavaScript 编写的 4G/5G 模组短信收发管理界面",
+    "type": "通信/蜂窝网络"
+  },
+  "luci-app-smstools3": {
+    "description": "SMSTools3 短信网关守护进程与网页管理界面",
+    "type": "通信/蜂窝网络"
+  },
+  "luci-app-snmpd": {
+    "description": "SNMP 简单网络管理协议服务，供 Zabbix 等监控系统采集数据",
+    "type": "监控"
+  },
+  "luci-app-socat": {
+    "description": "Socat 多功能双向数据转发与端口映射（IPv4/IPv6）工具",
+    "type": "网络"
+  },
+  "luci-app-softethervpn": {
+    "description": "SoftEther VPN 服务端/客户端高级配置界面",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-spdmodem": {
+    "description": "展锐/特定芯片 4G/5G 蜂窝模组管理插件",
+    "type": "通信/蜂窝网络"
+  },
+  "luci-app-speedtest-web": {
+    "description": "网页端互联网宽带速度测试工具",
+    "type": "监控"
+  },
+  "luci-app-spotifyd": {
+    "description": "Spotifyd 开源轻量级 Spotify Connect 音乐接收器",
+    "type": "下载/媒体"
+  },
+  "luci-app-sqm-autorate": {
+    "description": "SQM Autorate 根据实时延迟动态自动调整 SQM 限速带宽",
+    "type": "网络"
+  },
+  "luci-app-squid": {
+    "description": "Squid 经典高性能 HTTP/HTTPS 正向与缓存代理服务器",
+    "type": "代理"
+  },
+  "luci-app-squid-adv": {
+    "description": "Squid 高级配置版代理服务器管理界面",
+    "type": "代理"
+  },
+  "luci-app-ss-redir": {
+    "description": "Shadowsocks 透明代理（ss-redir）配置插件",
+    "type": "代理"
+  },
+  "luci-app-sshtunnel": {
+    "description": "SSH 加密隧道与端口转发管理工具",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-ssr-mudb-server": {
+    "description": "SSR 多用户数据库服务端管理界面",
+    "type": "代理"
+  },
+  "luci-app-ssrserver-python": {
+    "description": "Python 版 ShadowsocksR 服务端管理界面",
+    "type": "代理"
+  },
+  "luci-app-ssw": {
+    "description": "SSW 代理或无线快捷切换工具",
+    "type": "代理"
+  },
+  "luci-app-store": {
+    "description": "iStore 可视化 OpenWrt 应用商店，支持一键安装卸载插件",
+    "type": "系统"
+  },
+  "luci-app-strongswan-swanctl": {
+    "description": "strongSwan（swanctl）新一代 IPsec VPN 协议管理界面",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-subconverter": {
+    "description": "Subconverter 代理订阅链接格式转换服务管理界面",
+    "type": "代理"
+  },
+  "luci-app-sunpanel": {
+    "description": "Sun-Panel 简约美观的个人服务器与 NAS 导航面板",
+    "type": "智能家居/应用"
+  },
+  "luci-app-supervisord": {
+    "description": "Supervisor 后台进程守护与状态监控管理界面",
+    "type": "系统"
+  },
+  "luci-app-suselogin": {
+    "description": "高校校园网自动登录认证客户端",
+    "type": "校园网/认证"
+  },
+  "luci-app-switch-lan-play": {
+    "description": "Switch LAN Play 让任天堂 Switch 玩家通过互联网进行局域网联机",
+    "type": "游戏加速"
+  },
+  "luci-app-switchtools": {
+    "description": "交换机端口状态、VLAN 与速率配置辅助工具",
+    "type": "网络"
+  },
+  "luci-app-syncthing": {
+    "description": "Syncthing 开源去中心化多设备文件实时同步工具",
+    "type": "存储/文件"
+  },
+  "luci-app-synology": {
+    "description": "群晖 NAS 相关辅助挂载或引导管理工具",
+    "type": "存储/文件"
+  },
+  "luci-app-syscontrol": {
+    "description": "系统参数快捷控制与维护工具",
+    "type": "系统"
+  },
+  "luci-app-sysctl": {
+    "description": "在网页端编辑与调整 Linux 内核 sysctl 参数",
+    "type": "系统"
+  },
+  "luci-app-systools": {
+    "description": "常用系统维护、修复与诊断工具合集",
+    "type": "系统"
+  },
+  "luci-app-sysuh3c": {
+    "description": "中山大学等高校 H3C 802.1X 校园网认证客户端",
+    "type": "校园网/认证"
+  },
+  "luci-app-tailscale-community": {
+    "description": "社区维护增强版 Tailscale 异地组网管理界面",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-taskplan": {
+    "description": "可视化定时任务（Crontab）与电源/服务计划管理工具",
+    "type": "系统"
+  },
+  "luci-app-tasks": {
+    "description": "后台任务队列与执行状态管理插件",
+    "type": "系统"
+  },
+  "luci-app-taskschedule": {
+    "description": "定时任务与计划调度管理插件",
+    "type": "系统"
+  },
+  "luci-app-tcpdump": {
+    "description": "网页端调用 tcpdump 进行实时网络数据包捕获与分析",
+    "type": "监控"
+  },
+  "luci-app-telegrambot": {
+    "description": "Telegram Bot 机器人远程监控与控制路由器插件",
+    "type": "监控"
+  },
+  "luci-app-tencentcloud-cos": {
+    "description": "腾讯云对象存储（COS）挂载或备份管理插件",
+    "type": "存储/文件"
+  },
+  "luci-app-tencentddns": {
+    "description": "腾讯云域名动态解析（TencentDDNS）客户端",
+    "type": "网络"
+  },
+  "luci-app-timecontrol": {
+    "description": "设备上网时间段控制插件",
+    "type": "安全"
+  },
+  "luci-app-timedreboot": {
+    "description": "定时重启路由器计划配置工具",
+    "type": "系统"
+  },
+  "luci-app-timewol": {
+    "description": "定时发送局域网唤醒（WOL）开机魔术包",
+    "type": "工具"
+  },
+  "luci-app-tinyfecvpn": {
+    "description": "TinyfecVPN 支持前向纠错（FEC）抗丢包的加密 VPN 工具",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-tinyfilemanager": {
+    "description": "TinyFileManager 单文件轻量级 PHP 网页文件管理器",
+    "type": "存储/文件"
+  },
+  "luci-app-tinyproxy": {
+    "description": "Tinyproxy 极轻量级 HTTP/HTTPS 代理服务器",
+    "type": "代理"
+  },
+  "luci-app-tn-lldpd": {
+    "description": "Terranet 增强版 LLDP 链路层发现协议管理界面",
+    "type": "网络"
+  },
+  "luci-app-tn-netports": {
+    "description": "可视化展示路由器各个物理网口连接速率与状态",
+    "type": "监控"
+  },
+  "luci-app-tor": {
+    "description": "Tor 洋葱路由匿名网络客户端/中继管理界面",
+    "type": "代理"
+  },
+  "luci-app-torbp": {
+    "description": "Tor Bridge/Proxy 匿名代理增强插件",
+    "type": "代理"
+  },
+  "luci-app-tower": {
+    "description": "Tower 多节点或系统服务集中管理面板",
+    "type": "监控"
+  },
+  "luci-app-travelmate": {
+    "description": "Travelmate 便携旅行路由器 Wi-Fi 上联自动扫描与重连工具",
+    "type": "网络"
+  },
+  "luci-app-ttl": {
+    "description": "修改数据包 TTL 值（常用于防共享检测或校园网环境）",
+    "type": "校园网/认证"
+  },
+  "luci-app-typecho": {
+    "description": "Typecho 轻量级开源个人博客系统部署与管理插件",
+    "type": "工具"
+  },
+  "luci-app-ua2f": {
+    "description": "UA2F 修改 HTTP 请求 User-Agent，常用于校园网防多设备共享检测",
+    "type": "校园网/认证"
+  },
+  "luci-app-uapi": {
+    "description": "OpenWrt UAPI/UBUS 接口调试与管理插件",
+    "type": "开发/AI"
+  },
+  "luci-app-ubuntu": {
+    "description": "在路由器/Docker 上一键部署运行 Ubuntu 容器环境",
+    "type": "Docker/虚拟化"
+  },
+  "luci-app-ubuntu2": {
+    "description": "新版 Ubuntu 桌面/容器环境部署与管理插件",
+    "type": "Docker/虚拟化"
+  },
+  "luci-app-unblockmusic": {
+    "description": "解锁网易云音乐灰色无版权歌曲的本地代理服务",
+    "type": "下载/媒体"
+  },
+  "luci-app-unblockneteasemusic": {
+    "description": "UnblockNeteaseMusic 网易云音乐灰色歌曲解锁插件",
+    "type": "下载/媒体"
+  },
+  "luci-app-unbound": {
+    "description": "Unbound 高安全性、支持 DNSSEC 的递归 DNS 解析服务器",
+    "type": "DNS/去广告"
+  },
+  "luci-app-unifi": {
+    "description": "Ubiquiti UniFi 无线控制器部署与管理界面",
+    "type": "网络"
+  },
+  "luci-app-unishare": {
+    "description": "UniShare 统一管理 Samba/NFS/WebDAV 共享目录的插件",
+    "type": "存储/文件"
+  },
+  "luci-app-uptimekuma": {
+    "description": "Uptime Kuma 开源服务可用性与正常运行时间监控面板",
+    "type": "监控"
+  },
+  "luci-app-usbmodem": {
+    "description": "USB 接口 4G/5G 上网卡/蜂窝调制解调器管理界面",
+    "type": "通信/蜂窝网络"
+  },
+  "luci-app-usque": {
+    "description": "Usque Cloudflare WARP MASQUE 协议客户端管理界面",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-usteer": {
+    "description": "usteer 轻量级 Wi-Fi 客户端漫游引导守护进程",
+    "type": "网络"
+  },
+  "luci-app-ustreamer": {
+    "description": "uStreamer 高性能轻量级 MJPG USB 摄像头推流服务",
+    "type": "下载/媒体"
+  },
+  "luci-app-uugamebooster": {
+    "description": "网易 UU 游戏加速器路由器端插件",
+    "type": "游戏加速"
+  },
+  "luci-app-v2ray-server": {
+    "description": "V2Ray 服务端多协议节点搭建与管理界面",
+    "type": "代理"
+  },
+  "luci-app-vantage": {
+    "description": "Vantage 仪表盘与系统综合状态概览插件",
+    "type": "监控"
+  },
+  "luci-app-vantage-aps": {
+    "description": "Vantage 多 AP 无线接入点集中监控插件",
+    "type": "监控"
+  },
+  "luci-app-vantage-tailscale": {
+    "description": "Vantage Tailscale 组网状态可视化监控模块",
+    "type": "监控"
+  },
+  "luci-app-vantage-traffic": {
+    "description": "Vantage 网络流量可视化分析模块",
+    "type": "监控"
+  },
+  "luci-app-vaultwarden": {
+    "description": "Vaultwarden（Bitwarden 兼容）开源自托管密码库服务",
+    "type": "安全"
+  },
+  "luci-app-verysync": {
+    "description": "微力同步（Verysync）高速多设备 P2P 文件同步工具",
+    "type": "存储/文件"
+  },
+  "luci-app-virtualdog": {
+    "description": "VirtualDog 虚拟网络/容器辅助守护工具",
+    "type": "Docker/虚拟化"
+  },
+  "luci-app-vless-core": {
+    "description": "VLESS 协议核心代理服务管理插件",
+    "type": "代理"
+  },
+  "luci-app-vlmcsd": {
+    "description": "vlmcsd 局域网 KMS 激活服务器（Windows/Office 内网激活）",
+    "type": "工具"
+  },
+  "luci-app-vnstat2": {
+    "description": "vnStat 2 轻量级按日/月/年统计网络总流量的监控工具",
+    "type": "监控"
+  },
+  "luci-app-vnt": {
+    "description": "VNT 高性能开源异地组网 VPN 工具管理界面",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-vsftpd": {
+    "description": "vsftpd 安全轻量级 FTP 文件传输服务器",
+    "type": "存储/文件"
+  },
+  "luci-app-wan-mac": {
+    "description": "快捷查看与克隆/修改 WAN 口 MAC 地址",
+    "type": "网络"
+  },
+  "luci-app-watchdog": {
+    "description": "系统与网络看门狗，故障时自动告警或重启",
+    "type": "系统"
+  },
+  "luci-app-webadmin": {
+    "description": "修改 LuCI 网页管理后台的监听端口与 HTTPS 访问设置",
+    "type": "系统"
+  },
+  "luci-app-webviewdev": {
+    "description": "WebView 前端开发与调试辅助工具插件",
+    "type": "开发/AI"
+  },
+  "luci-app-webvirtcloud": {
+    "description": "WebVirtCloud 基于 KVM/libvirt 的虚拟机网页管理平台",
+    "type": "Docker/虚拟化"
+  },
+  "luci-app-wechatpush": {
+    "description": "微信推送（WeChatPush）路由器状态、IP 变动与设备上下线通知",
+    "type": "监控"
+  },
+  "luci-app-weechat": {
+    "description": "WeeChat 终端 IRC/即时聊天客户端网页管理插件",
+    "type": "工具"
+  },
+  "luci-app-wifidog": {
+    "description": "WiFiDog 无线热点强制认证网关插件",
+    "type": "网络"
+  },
+  "luci-app-wifihistory": {
+    "description": "记录并查看历史连接过 Wi-Fi 的设备及信号记录",
+    "type": "监控"
+  },
+  "luci-app-wizard": {
+    "description": "简洁的路由器首次安装与上网设置向导",
+    "type": "系统"
+  },
+  "luci-app-wizzard": {
+    "description": "路由器快速初始化与网络参数配置向导",
+    "type": "系统"
+  },
+  "luci-app-wolplus": {
+    "description": "增强版网络唤醒（WOL+），支持保存多台设备信息一键开机",
+    "type": "工具"
+  },
+  "luci-app-wrtbwmon": {
+    "description": "按局域网设备 IP/MAC 统计实时速率与累计流量的监控工具",
+    "type": "监控"
+  },
+  "luci-app-wxedge": {
+    "description": "网心云（WxEdge）容器魔方边缘计算节点插件",
+    "type": "工具"
+  },
+  "luci-app-xclient": {
+    "description": "XClient 代理或远程接入客户端管理界面",
+    "type": "代理"
+  },
+  "luci-app-xfrpc": {
+    "description": "xfrpc C 语言版超轻量级 FRP 内网穿透客户端",
+    "type": "VPN/内网穿透"
+  },
+  "luci-app-xinetd": {
+    "description": "xinetd 超级互联网服务守护进程配置界面",
+    "type": "系统"
+  },
+  "luci-app-xjay": {
+    "description": "XJay 代理核心/节点辅助管理插件",
+    "type": "代理"
+  },
+  "luci-app-xlnetacc": {
+    "description": "迅雷快鸟宽带提速路由器端插件",
+    "type": "网络"
+  },
+  "luci-app-xray-status": {
+    "description": "Xray 代理运行状态与连接信息监控页面",
+    "type": "代理"
+  },
+  "luci-app-xteve": {
+    "description": "xTeVe 将 IPTV m3u 播放列表模拟为 HDHomeRun 供 Plex/Emby 使用",
+    "type": "下载/媒体"
+  },
+  "luci-app-xunlei": {
+    "description": "迅雷下载 NAS 版路由器端管理界面",
+    "type": "下载/媒体"
+  },
+  "luci-app-xunyou": {
+    "description": "迅游加速器路由器端插件",
+    "type": "游戏加速"
+  },
+  "luci-app-ympd": {
+    "description": "ympd 轻量级 MPD 音乐播放器网页遥控界面",
+    "type": "下载/媒体"
+  },
+  "luci-app-yt-dlp": {
+    "description": "yt-dlp 网页端视频/音频下载工具（支持主流视频网站）",
+    "type": "下载/媒体"
+  },
+  "luci-app-zdinnav": {
+    "description": "ZdinNav 个人路由器与内网服务导航页插件",
+    "type": "智能家居/应用"
+  },
+  "luci-theme-argon": {
+    "description": "广受欢迎的简洁美观响应式 LuCI 主题（Argon）",
+    "type": "主题"
+  },
+  "luci-theme-design": {
+    "description": "现代扁平化风格的 LuCI 主题（Design）",
+    "type": "主题"
+  },
+  "luci-theme-alpha": {
+    "description": "极简毛玻璃风格的 LuCI 主题（Alpha）",
+    "type": "主题"
+  },
+  "luci-theme-argone": {
+    "description": "Argon 主题的第三方分支/增强版（Argone）",
+    "type": "主题"
+  },
+  "luci-theme-aurora": {
+    "description": "极光视觉风格的现代 LuCI 主题（Aurora）",
+    "type": "主题"
+  },
+  "luci-theme-bootstrap": {
+    "description": "OpenWrt 默认的 Bootstrap 风格 LuCI 主题",
+    "type": "主题"
+  },
+  "luci-theme-carbon": {
+    "description": "深色调极简风格的 LuCI 主题（Carbon）",
+    "type": "主题"
+  },
+  "luci-theme-dashboard": {
+    "description": "仪表盘布局风格的 LuCI 主题（Dashboard）",
+    "type": "主题"
+  },
+  "luci-theme-edge": {
+    "description": "现代边缘/卡片设计风格的 LuCI 主题（Edge）",
+    "type": "主题"
+  },
+  "luci-theme-footstrap": {
+    "description": "基于 Bootstrap 优化的轻量 LuCI 主题（Footstrap）",
+    "type": "主题"
+  },
+  "luci-theme-glass": {
+    "description": "半透明玻璃质感风格的 LuCI 主题（Glass）",
+    "type": "主题"
+  },
+  "luci-theme-inas": {
+    "description": "面向 NAS/存储场景设计的 LuCI 主题（iNAS）",
+    "type": "主题"
+  },
+  "luci-theme-istorenas": {
+    "description": "iStoreNAS 风格的 LuCI 管理界面主题",
+    "type": "主题"
+  },
+  "luci-theme-lightblue": {
+    "description": "浅蓝清新配色风格的 LuCI 主题（Lightblue）",
+    "type": "主题"
+  },
+  "luci-theme-liquid": {
+    "description": "液态玻璃/流体视觉风格的 LuCI 主题（Liquid）",
+    "type": "主题"
+  },
+  "luci-theme-maofan": {
+    "description": "猫饭定制风格的 LuCI 主题（Maofan）",
+    "type": "主题"
+  },
+  "luci-theme-material": {
+    "description": "Google Material Design 风格的 LuCI 主题",
+    "type": "主题"
+  },
+  "luci-theme-material3": {
+    "description": "Google Material Design 3 风格的 LuCI 主题",
+    "type": "主题"
+  },
+  "luci-theme-merona": {
+    "description": "Merona 定制风格的 LuCI 主题",
+    "type": "主题"
+  },
+  "luci-theme-openmptcprouter": {
+    "description": "OpenMPTCProuter 默认使用的定制 LuCI 主题",
+    "type": "主题"
+  },
+  "luci-theme-routerich": {
+    "description": "Routerich 定制风格的 LuCI 主题",
+    "type": "主题"
+  },
+  "luci-theme-shadcn": {
+    "description": "参考 shadcn/ui 设计语言的现代 LuCI 主题",
+    "type": "主题"
+  },
+  "luci-theme-spectra": {
+    "description": "Spectra 定制现代风格 LuCI 主题",
+    "type": "主题"
+  },
+  "luci-theme-teleofis": {
+    "description": "Teleofis 设备定制风格的 LuCI 主题",
+    "type": "主题"
+  },
+  "luci-theme-vantage": {
+    "description": "Vantage 仪表盘风格的 LuCI 主题",
+    "type": "主题"
+  },
+  "luci-i18n-base-zh-cn": {
+    "description": "LuCI 管理界面的简体中文语言包",
+    "type": "必备"
+  },
+  "luci-i18n-acl-zh-cn": {
+    "description": "luci-app-acl 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-acme-zh-cn": {
+    "description": "luci-app-acme 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-adblock-fast-zh-cn": {
+    "description": "luci-app-adblock-fast 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-adblock-zh-cn": {
+    "description": "luci-app-adblock 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-adguardhome-zh-cn": {
+    "description": "luci-app-adguardhome 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-advanced-reboot-zh-cn": {
+    "description": "luci-app-advanced-reboot 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-antiblock-zh-cn": {
+    "description": "luci-app-antiblock 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-apinger-zh-cn": {
+    "description": "luci-app-apinger 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-aria2-zh-cn": {
+    "description": "luci-app-aria2 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-attendedsysupgrade-zh-cn": {
+    "description": "luci-app-attendedsysupgrade 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-aurora-config-zh-cn": {
+    "description": "luci-app-aurora-config 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-babeld-zh-cn": {
+    "description": "luci-app-babeld 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-banip-zh-cn": {
+    "description": "luci-app-banip 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-battstatus-zh-cn": {
+    "description": "电池电量状态监控（battstatus）的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-bcp38-zh-cn": {
+    "description": "luci-app-bcp38 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-bmx7-zh-cn": {
+    "description": "luci-app-bmx7 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-chrony-zh-cn": {
+    "description": "luci-app-chrony 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-clamav-zh-cn": {
+    "description": "luci-app-clamav 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-clashoo-zh-cn": {
+    "description": "luci-app-clashoo 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-cloudflared-zh-cn": {
+    "description": "luci-app-cloudflared 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-commands-zh-cn": {
+    "description": "luci-app-commands 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-coovachilli-zh-cn": {
+    "description": "luci-app-coovachilli 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-crowdsec-firewall-bouncer-zh-cn": {
+    "description": "luci-app-crowdsec-firewall-bouncer 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-csshnpd-zh-cn": {
+    "description": "luci-app-csshnpd 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-dashboard-zh-cn": {
+    "description": "仪表盘界面（dashboard）的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-dawn-zh-cn": {
+    "description": "luci-app-dawn 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-ddns-zh-cn": {
+    "description": "luci-app-ddns 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-dockerman-zh-cn": {
+    "description": "luci-app-dockerman 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-dsl-zh-cn": {
+    "description": "DSL 宽带调制解调器状态界面的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-dump1090-zh-cn": {
+    "description": "luci-app-dump1090 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-email-zh-cn": {
+    "description": "luci-app-email 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-eoip-zh-cn": {
+    "description": "luci-app-eoip 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-eqos-zh-cn": {
+    "description": "luci-app-eqos 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-example-zh-cn": {
+    "description": "luci-app-example 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-filebrowser-zh-cn": {
+    "description": "luci-app-filebrowser 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-filemanager-zh-cn": {
+    "description": "luci-app-filemanager 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-firewall-zh-cn": {
+    "description": "luci-app-firewall 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-frpc-zh-cn": {
+    "description": "luci-app-frpc 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-frps-zh-cn": {
+    "description": "luci-app-frps 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-fwknopd-zh-cn": {
+    "description": "luci-app-fwknopd 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-hd-idle-zh-cn": {
+    "description": "luci-app-hd-idle 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-https-dns-proxy-zh-cn": {
+    "description": "luci-app-https-dns-proxy 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-irqbalance-zh-cn": {
+    "description": "luci-app-irqbalance 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-keepalived-zh-cn": {
+    "description": "luci-app-keepalived 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-ksmbd-zh-cn": {
+    "description": "luci-app-ksmbd 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-ledtrig-rssi-zh-cn": {
+    "description": "luci-app-ledtrig-rssi 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-ledtrig-switch-zh-cn": {
+    "description": "luci-app-ledtrig-switch 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-ledtrig-usbport-zh-cn": {
+    "description": "luci-app-ledtrig-usbport 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-libreswan-zh-cn": {
+    "description": "luci-app-libreswan 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-lldpd-zh-cn": {
+    "description": "luci-app-lldpd 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-lorawan-basicstation-zh-cn": {
+    "description": "luci-app-lorawan-basicstation 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-lxc-zh-cn": {
+    "description": "luci-app-lxc 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-minidlna-zh-cn": {
+    "description": "luci-app-minidlna 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-mosquitto-zh-cn": {
+    "description": "luci-app-mosquitto 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-mwan3-zh-cn": {
+    "description": "luci-app-mwan3 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-natmap-zh-cn": {
+    "description": "luci-app-natmap 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-nextdns-zh-cn": {
+    "description": "luci-app-nextdns 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-nlbwmon-zh-cn": {
+    "description": "luci-app-nlbwmon 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-nut-zh-cn": {
+    "description": "luci-app-nut 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-ocserv-zh-cn": {
+    "description": "luci-app-ocserv 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-olsr-services-zh-cn": {
+    "description": "luci-app-olsr-services 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-olsr-viz-zh-cn": {
+    "description": "luci-app-olsr-viz 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-olsr-zh-cn": {
+    "description": "luci-app-olsr 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-omcproxy-zh-cn": {
+    "description": "luci-app-omcproxy 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-openlist-zh-cn": {
+    "description": "luci-app-openlist 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-openwisp-zh-cn": {
+    "description": "luci-app-openwisp 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-p910nd-zh-cn": {
+    "description": "luci-app-p910nd 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-package-manager-zh-cn": {
+    "description": "luci-app-package-manager 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-pagekitec-zh-cn": {
+    "description": "luci-app-pagekitec 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-pbr-zh-cn": {
+    "description": "luci-app-pbr 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-privoxy-zh-cn": {
+    "description": "luci-app-privoxy 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-qos-legacy-zh-cn": {
+    "description": "luci-app-qos-legacy 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-qosify-zh-cn": {
+    "description": "luci-app-qosify 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-radicale3-zh-cn": {
+    "description": "luci-app-radicale3 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-rp-pppoe-server-zh-cn": {
+    "description": "luci-app-rp-pppoe-server 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-rustdesk-server-zh-cn": {
+    "description": "luci-app-rustdesk-server 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-samba4-zh-cn": {
+    "description": "luci-app-samba4 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-ser2net-zh-cn": {
+    "description": "luci-app-ser2net 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-sfp-info-zh-cn": {
+    "description": "luci-app-sfp-info 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-shunt-zh-cn": {
+    "description": "luci-app-shunt 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-smartdns-zh-cn": {
+    "description": "luci-app-smartdns 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-snmpd-zh-cn": {
+    "description": "luci-app-snmpd 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-softether-zh-cn": {
+    "description": "luci-app-softether 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-sqm-zh-cn": {
+    "description": "luci-app-sqm 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-squid-zh-cn": {
+    "description": "luci-app-squid 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-sshtunnel-zh-cn": {
+    "description": "luci-app-sshtunnel 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-statistics-zh-cn": {
+    "description": "luci-app-statistics 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-strongswan-swanctl-zh-cn": {
+    "description": "luci-app-strongswan-swanctl 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-tailscale-community-zh-cn": {
+    "description": "luci-app-tailscale-community 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-tinyproxy-zh-cn": {
+    "description": "luci-app-tinyproxy 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-tor-zh-cn": {
+    "description": "luci-app-tor 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-transmission-zh-cn": {
+    "description": "luci-app-transmission 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-travelmate-zh-cn": {
+    "description": "luci-app-travelmate 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-ttyd-zh-cn": {
+    "description": "luci-app-ttyd 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-udpxy-zh-cn": {
+    "description": "luci-app-udpxy 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-uhttpd-zh-cn": {
+    "description": "luci-app-uhttpd 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-unbound-zh-cn": {
+    "description": "luci-app-unbound 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-upnp-zh-cn": {
+    "description": "luci-app-upnp 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-usteer-zh-cn": {
+    "description": "luci-app-usteer 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-ustreamer-zh-cn": {
+    "description": "luci-app-ustreamer 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-v2raya-zh-cn": {
+    "description": "luci-app-v2raya 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-vnstat2-zh-cn": {
+    "description": "luci-app-vnstat2 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-watchcat-zh-cn": {
+    "description": "luci-app-watchcat 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-wifihistory-zh-cn": {
+    "description": "luci-app-wifihistory 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-wifischedule-zh-cn": {
+    "description": "luci-app-wifischedule 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-wol-zh-cn": {
+    "description": "luci-app-wol 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-xfrpc-zh-cn": {
+    "description": "luci-app-xfrpc 的简体中文语言包",
+    "type": "语言包"
+  },
+  "luci-i18n-xinetd-zh-cn": {
+    "description": "luci-app-xinetd 的简体中文语言包",
+    "type": "语言包"
+  }
+}

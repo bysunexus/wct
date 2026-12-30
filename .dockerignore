@@ -1,0 +1,11 @@
+.git
+.gitignore
+bin/
+demo/
+docs/
+fixtures/
+web/node_modules/
+web/dist/
+internal/webui/dist/
+*.log
+.DS_Store
