@@ -14,5 +14,4 @@ services:
       - ./wct/bwrtbuilder:/bwrtbuilder
       - ./wct/bwrtimages:/bwrtimages
       - ./wct/bwrtlogs:/var/log/wct
-      - ./wct/app:/app
 
